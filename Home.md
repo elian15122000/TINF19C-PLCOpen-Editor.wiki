@@ -1,4 +1,4 @@
-# Welcome to the TINF19C-PLCOpen-Editor wiki!
+# Welcome to the PLCOpen-Editor wiki!
 
 ![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/PROJECT/Logo.png)
 
