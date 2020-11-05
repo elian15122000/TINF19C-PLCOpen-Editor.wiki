@@ -1,2 +1,3 @@
+
 This document provides a high-level overview and explains the architecture of the PLC Editor as a Web Application
 The document defines goals of the architecture, the use cases supported by the system, architectural styles and components that have been selected. The document provides a rationale for the architecture and design decisions made from the conceptual idea to its implementation.
