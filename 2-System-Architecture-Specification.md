@@ -8,7 +8,7 @@
    #### 3.1. Architectural Model
    #### 3.2. Component diagram
 ### 4. System design
-### 5. Subsystemspecification
+### 5. Subsystem specification
    #### 5.1. <MOD.001>: GUI
    #### 5.2. <MOD.002>: Command Line Tool
    #### 5.3. <MOD.003>: Filesystem
@@ -86,10 +86,84 @@ The *Execution Layer* on the other hand handels the conversion between graphical
 (INSERT IMAGE HERE)
 
 
+Here is a short description of the Purpose of each Component
 
 |  **Name** | **Layer**  | **Purpose**  | **Parent**  |
 |---|---|---|---|
 | GUI | Presentation | User interaction with the Software | None |
 | Navigation Tree | Presentation  | Switch and Add Programs  | GUI  |
 | Library FBs Tree | Presentation  | Add FBs to the program  | GUI  |
-| Library FBs Tree | Presentation  | Add FBs to the program  | GUI  |
+| Variables Interface | Presentation  | Add and delete Variables  | GUI  |
+| Editor | Presentation  | Move, delete and Connect Blocks  | GUI  |
+| Console | Presentation  | Logging | GUI  |
+| Debugger | Presentation  | Plausability  | GUI  |
+| Converter | Execution  | Conversion between XML and Graphical Elements  | None |
+| Filesystem | Execution  | File Organization | None |
+| Loader | Execution  | Load Program from XML file | Filesystem |
+| Saver |  Execution | Save changes to XML file | Filesystem  |
+
+### 4. System Design
+
+(INSERT IMAGE HERE)
+
+Here is short description of each function
+
+|  Component |  Function | Parameters  | Result  |
+|---|---|---|---|
+| Navigation Tree | addProgram(type)   |  Program type | XML Code saved into the XML file  |
+| Navigation Tree | deleteProgram(id) | Program Identifier | XML Code removed from the XML file |
+| Navigation Tree | openProgram(id) | Programm Identifier | Editor loads graphical elements of the program |
+| Library FBs Tree | addFb(id) | FB identifier | Function Block is added from the Library as a graphical element |
+| Variable Interface | addVariable(name, ...) | name, further parameters will be added later | local Variable added |
+| Variable Interface | deleteVariable(name) | name | local Variable deleted |
+| Console | log(HTML) | HTML Code | HTML code displayed in the console area |
+| Editor | getElementList() | none | Cytoscape Elements list |
+| Editor | loadElements(ElementList) | Cytoscape Elements List | Graphical Elements loaded into the editor |
+| Debugger | forceTrue(id) | Element Identifier | forces an Element's state to change to true for testing purpose |
+| Debugger | forceFalse(id) | Element Identifier | forces an Element's state to change to false for testing purpsoe |
+| Converter | convertToXML(ElementsList) | Cytoscape Elements List | The Elementslist is converted into XML code. Usually for saving |
+| Converter | convertToElements(XML) | Program XML Code | Program is converted into Elements List. usually for loading a program into the editor |
+| Loader | loadProject(FileId) | File Identifier | loads XML |
+| Loader | loadProgram(FileId, ProgramId) | File Identifier, Program Identifier | loads Program XML code |
+| Saver | saveProject(FileId) | File Identifer | saves changes to XML file. Changes being only on organizational level |
+| Saver | saveProgram(FileId,ProgramID) | File Identifier, Program Identifier | saves program changes to XML file |
+
+### 5. Subsystem Specification
+
+### 6. Technical Concepts
+
+#### 6.1. Persistence
+It is possible to 
+
+#### 6.2. User Interface
+The programming is done by using the Editor with help of the GUI
+
+#### 6.3. Ergonomics
+The GUI will be similar to the design of the exisiting OpenPLC User Interface, so users can quickly adapt.
+
+#### 6.4. Communication with other IT Systems
+It might be a possiblity worth considering to integrate the System with the OpenPLC Runtime, since the Runtime uses a Web Interface and the editor is a completely different software that requires different setup.
+
+#### 6.5. Deployment
+The System will either be deployed on a local host and then be accessed by the web browser or will be deployed on a cloud. This decision requires further consideration especially regarding the integration possibility from section 6.4.
+ 
+#### 6.6. Data Validation
+PLCXML allows transfer of programs even when they contain errors and are half-finished.
+The debugger however will warn the user of any detectable errors in the programs.
+
+#### 6.7. Exception Handling
+When the input file is imported no other user interaction is needed for the conversion. Therefore no other exception handling is needed.
+
+#### 6.8. Logging
+The logging is covered by the Console. The Console will log any warnings and errors detected while saving or opening the program.
+
+#### 6.9. Internationalisation
+GUI and the function blocks abbriviation are in English. So are any needed information like the user manual and the readme files. For this reason the software can be used internationally.
+
+#### 6.10. Testability
+The software is composed of different modules. These modules are tested separately. To receive an overview about the system tests the system test plan provides more information and the system test report contains all the results.
+Both documents will be created in the future.
+
+#### 6.11. Availability
+The software is realease under the MIT License. Some further consideraition regarding section 6.4. may take place in the future.
+
