@@ -1,16 +1,16 @@
 ### 1. [Introduction](#1-introduction-1)
-   #### 1.1. Glossar
+   #### 1.1. [Glossar](#11-glossar-1)
 ### 2. [System Overview](#2-System-Overview-1)
-   #### 2.1. System Environment
-   #### 2.2. Software Environment
-   #### 2.3. Quality Goals
-### 3. Architectural Concept
-   #### 3.1. Architectural Model
+   #### 2.1. [System Environment](#21-system-enviroment)
+   #### 2.2. [Software Environment](#22-software-enviroment)
+   #### 2.3. [Quality Goals](#23-quality-goals-1)
+### 3. [Architectural Concept](#3-Architectural-Concept-1)
+   #### 3.1. [Architectural Model](#31-Architectural-Model-1)
    #### 3.2. Component diagram
 ### 4. System design
 ### 5. Subsystem specification
    #### 5.1. <MOD.001>: GUI
-   #### 5.2. <MOD.002>: Command Line Tool
+   #### 5.2. <MOD.002>: Converter
    #### 5.3. <MOD.003>: Filesystem
 ### 6. Technical Concepts
    #### 6.1. Persistence
@@ -24,6 +24,7 @@
    #### 6.9. Internationalisation
    #### 6.10. Testability
    #### 6.11. Availability
+   #### 6.12 Dependencies
 
 ***
 
@@ -71,10 +72,10 @@ Dividing the software into smaller modules should help to make the software easi
 ### 2.3.3. Portability
 The use of the system should require as little setting up as possible. This allows the user to quickly start working on their projects.
 
-### 3. Architectural Concepts
+# 3. Architectural Concepts
 The System design will be based on the already exisiting [OpenPLC Editor](https://www.openplcproject.com/plcopen-editor/).
 
-#### 3.1. Architectural Model
+## 3.1. Architectural Model
 
 ![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Architectural%20Model.png)
 
@@ -82,9 +83,10 @@ The **Presentation Layer** consist of the GUI which contains all the components 
 These Components will be discussed in chapter 3.2.
 The **Execution Layer** on the other hand handels the conversion between graphical element and XML code, while also keeping track of the XML file Version.
 
-#### 3.2. Component diagram
-
+## 3.2. Component diagram
+The numbers in the diagram are meant to show the reader where to start reading.
 ![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Component%20Model.png)
+
 
 
 Here is a short description of the Purpose of each Component
@@ -103,7 +105,7 @@ Here is a short description of the Purpose of each Component
 | Loader | Execution  | Load Program from XML file | Filesystem |
 | Saver |  Execution | Save changes to XML file | Filesystem  |
 
-### 4. System Design
+# 4. System Design
 
 ![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/System%20Model.png)
 
@@ -129,42 +131,82 @@ Here is short description of each function
 | Saver | saveProject(FileId) | File Identifer | saves changes to XML file. Changes being only on organizational level |
 | Saver | saveProgram(FileId,ProgramID) | File Identifier, Program Identifier | saves program changes to XML file |
 
-### 5. Subsystem Specification
+# 5. Subsystem Specification
 
-### 6. Technical Concepts
+## 5.1 <MOD.001> GUI
+The GUI should allow the user to navigate through the programs, use the editor to create programs with function blocks from the library, create variables and display errors. The CytoscapeJS library is used for graphical programming and the converter is used for saving and loading existing programs. Its output provides a list of elements.
 
-#### 6.1. Persistence
+|**<MOD.001>**|**GUI**|
+|---|---|
+|System requirements covered|/LF10/,/LF20/,/LF40/,/LF60/,/LF90/,/LF100/|
+|Service|-Navigate project programs<br>-Create program variables<br>-Logging<br>-Library for function blocks<br>-Edit and connect function blocks<br>-Debugging|
+|Interfaces|-Cytoscape JS library<br>-Converter|
+|External Data|-Elementlist output of converter<br>-Library of function blocks|
+|Storage location|Source Code not created yet|
+
+
+## 5.2 <MOD.002> Converter
+The Converter should convert between XML code and Graphical Elements.
+For this it uses the DOMparser and the Cytospcape Js Library.
+The Converter should also check for invalidities in the File before converting.
+
+|**<MOD.002>**|**Converter**|
+|---|---|
+|System requirements covered|/LF50/,/LF70/,/LF80/|
+|Service|-Convert a data for loading or saving<br>-File validation|
+|Interfaces|-DOM-Parser<br>-Cytoscape JS library|
+|External Data|-XML file(optionally withAML-wrapper)|
+|Storage location|Source Code not created yet|
+
+## 5.3 <MOD.003> File System
+The file system loads or saves an XML file, which can optionally contain an AML-wrapper. It runs using the FAT system (on Windows). The FAT System might be reconsidered later on.
+
+|**<MOD.003>**|**File System**|
+|---|---|
+|System requirements covered|/LF50/,/LF70/,/LF80/|
+|Service|-Load or save file|
+|Interfaces|-FAT for Windows|
+|External Data|-XML file(optionally with AML-wrapper)|
+|Storage location|Source Code not created yet|
+
+
+# 6. Technical Concepts
+The file system loads or saves an XML file, which can optionally contain an AML-wrapper. It runs over the FAT system (on Windows).
+
+## 6.1. Persistence
 It is possible to 
 
-#### 6.2. User Interface
+## 6.2. User Interface
 The programming is done by using the Editor with help of the GUI
 
-#### 6.3. Ergonomics
+## 6.3. Ergonomics
 The GUI will be similar to the design of the exisiting OpenPLC User Interface, so users can quickly adapt.
 
-#### 6.4. Communication with other IT Systems
+## 6.4. Communication with other IT Systems
 It might be a possiblity worth considering to integrate the System with the OpenPLC Runtime, since the Runtime uses a Web Interface and the editor is a completely different software that requires different setup.
 
-#### 6.5. Deployment
+## 6.5. Deployment
 The System will either be deployed on a local host and then be accessed by the web browser or will be deployed on a cloud. This decision requires further consideration especially regarding the integration possibility from section 6.4.
  
-#### 6.6. Data Validation
+## 6.6. Data Validation
 PLCXML allows transfer of programs even when they contain errors and are half-finished.
 The debugger however will warn the user of any detectable errors in the programs.
 
-#### 6.7. Exception Handling
+## 6.7. Exception Handling
 When the input file is imported no other user interaction is needed for the conversion. Therefore no other exception handling is needed.
 
-#### 6.8. Logging
+## 6.8. Logging
 The logging is covered by the Console. The Console will log any warnings and errors detected while saving or opening the program.
 
-#### 6.9. Internationalisation
+## 6.9. Internationalisation
 GUI and the function blocks abbriviation are in English. So are any needed information like the user manual and the readme files. For this reason the software can be used internationally.
 
-#### 6.10. Testability
+## 6.10. Testability
 The software is composed of different modules. These modules are tested separately. To receive an overview about the system tests the system test plan provides more information and the system test report contains all the results.
 Both documents will be created in the future.
 
-#### 6.11. Availability
+## 6.11. Availability
 The software is realease under the MIT License. Some further consideraition regarding section 6.4. may take place in the future.
 
+## 6.12 Dependencies
+The Software requires the use of an exterinal JavaScript Library called [Cytoscape](https://js.cytoscape.org/) to aid in working graphical elements.
