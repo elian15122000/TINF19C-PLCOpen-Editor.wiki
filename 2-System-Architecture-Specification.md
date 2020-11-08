@@ -76,14 +76,15 @@ The System design will be based on the already exisiting [OpenPLC Editor](https:
 
 #### 3.1. Architectural Model
 
-(INSERT IMAGE HERE)
+![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Architectural%20Model.png)
+
 The **Presentation Layer** consist of the GUI which contains all the components the user need to start editing their program.
 These Components will be discussed in chapter 3.2.
-The *Execution Layer* on the other hand handels the conversion between graphical element and XML code, while also keeping track of the XML file Version.
+The **Execution Layer** on the other hand handels the conversion between graphical element and XML code, while also keeping track of the XML file Version.
 
 #### 3.2. Component diagram
 
-(INSERT IMAGE HERE)
+![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Component%20Model.png)
 
 
 Here is a short description of the Purpose of each Component
@@ -104,7 +105,7 @@ Here is a short description of the Purpose of each Component
 
 ### 4. System Design
 
-(INSERT IMAGE HERE)
+![](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/System%20Model.png)
 
 Here is short description of each function
 
