@@ -1,30 +1,30 @@
-### 1. [Introduction](#1-introduction-1)
-   #### 1.1. [Glossar](#11-glossar-1)
-### 2. [System Overview](#2-System-Overview-1)
-   #### 2.1. [System Environment](#21-system-enviroment)
-   #### 2.2. [Software Environment](#22-software-enviroment)
-   #### 2.3. [Quality Goals](#23-quality-goals-1)
-### 3. [Architectural Concept](#3-Architectural-Concept-1)
-   #### 3.1. [Architectural Model](#31-Architectural-Model-1)
-   #### 3.2. Component diagram
-### 4. System design
-### 5. Subsystem specification
-   #### 5.1. <MOD.001>: GUI
-   #### 5.2. <MOD.002>: Converter
-   #### 5.3. <MOD.003>: Filesystem
-### 6. Technical Concepts
-   #### 6.1. Persistence
-   #### 6.2. User Interface
-   #### 6.3. Ergonomics
-   #### 6.4. Communication with other IT Systems
-   #### 6.5. Deployment
-   #### 6.6. Data Validation
-   #### 6.7. Exception Handling
-   #### 6.8. Logging
-   #### 6.9. Internationalisation
-   #### 6.10. Testability
-   #### 6.11. Availability
-   #### 6.12 Dependencies
+1. [Introduction](#1-introduction)
+<br>1.1.  [Glossar](#11-glossar)
+2. [System Overview](#2-System-Overview)
+<br>2.1. [System Environment](#21-system-enviroment)
+<br>2.2. [Software Environment](#22-software-enviroment)
+<br>2.3. [Quality Goals](#23-quality-goals)
+3. [Architectural Concepts](#3-architectural-concepts)
+<br>3.1. [Architectural Model](#31-Architectural-Model)
+<br>3.2. [Component diagram](#32-Component-diagram)
+4. [System Design](#4-system-design)
+5. [Subsystem specification](#5-Subsystem-specification)
+<br>5.1. [<MOD.001>: GUI](#51-MOD001)
+<br>5.2. [<MOD.002>: Converter](#52-MOD002)
+<br>5.3. [<MOD.003>: Filesystem](#53-MOD003)
+6. [Technical Concepts](#6-Technical-Concepts)
+<br>6.1. [Persistence](#61-Persistence)
+<br>6.2. [User Interface](#62-User-Interface)
+<br>6.3. [Ergonomics](#63-Ergonomics)
+<br>6.4. [Communication with other IT Systems](#64-Communication-with-other-IT-Systems)
+<br>6.5. [Deployment](#65-Deployment)
+<br>6.6. [Data Validation](#66-Data-Validation)
+<br>6.7. [Exception Handling](#67-Exception-Handling)
+<br>6.8. [Logging](#68-Logging)
+<br>6.9. [Internationalisation](#69-Internationalisation)
+<br>6.10. [Testability](#610-Testability)
+<br>6.11. [Availability](#611-Availability)
+<br>6.12 [Dependencies](#612-Dependencies)
 
 ***
 
@@ -73,6 +73,7 @@ Dividing the software into smaller modules should help to make the software easi
 The use of the system should require as little setting up as possible. This allows the user to quickly start working on their projects.
 
 # 3. Architectural Concepts
+
 The System design will be based on the already exisiting [OpenPLC Editor](https://www.openplcproject.com/plcopen-editor/).
 
 ## 3.1. Architectural Model
