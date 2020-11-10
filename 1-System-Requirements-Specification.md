@@ -186,6 +186,16 @@ This function block maintains its output in one of two stable states TRUE or FAL
 * RS function block<br>
 This function block maintains its output in one of two stable states TRUE or FALSE. The output can be set or reset by applying a TRUE signal to the Set or Reset inputs. If both inputs are TRUE the output is FALSE. [4]
 
+Here is an overview of all categories that shall be supported:
+
+* Standard function blocks
+* Logical function blocks
+* Comparison function blocks
+* Arithmetic function blocks
+* Bit-shift function blocks
+* Numerical function blocks
+* Basic function blocks
+
 ## 4.3 /LD30/File types	
 The system shall work with the file types, PLCopen XML and AML. It must transfer these files into a graphical PLC program or be able to export a PLC program in one of these file types. 
 
