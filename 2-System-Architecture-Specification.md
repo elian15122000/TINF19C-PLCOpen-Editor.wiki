@@ -13,18 +13,17 @@
 <br>5.2. [<MOD.002>: Converter](#52-MOD002)
 <br>5.3. [<MOD.003>: Filesystem](#53-MOD003)
 6. [Technical Concepts](#6-Technical-Concepts)
-<br>6.1. [Persistence](#61-Persistence)
-<br>6.2. [User Interface](#62-User-Interface)
-<br>6.3. [Ergonomics](#63-Ergonomics)
-<br>6.4. [Communication with other IT Systems](#64-Communication-with-other-IT-Systems)
-<br>6.5. [Deployment](#65-Deployment)
-<br>6.6. [Data Validation](#66-Data-Validation)
-<br>6.7. [Exception Handling](#67-Exception-Handling)
-<br>6.8. [Logging](#68-Logging)
-<br>6.9. [Internationalisation](#69-Internationalisation)
-<br>6.10. [Testability](#610-Testability)
-<br>6.11. [Availability](#611-Availability)
-<br>6.12 [Dependencies](#612-Dependencies)
+<br>6.1. [User Interface](#61-User-Interface)
+<br>6.2. [Ergonomics](#62-Ergonomics)
+<br>6.3. [Communication with other IT Systems](#63-Communication-with-other-IT-Systems)
+<br>6.4. [Deployment](#64-Deployment)
+<br>6.5. [Data Validation](#65-Data-Validation)
+<br>6.6. [Exception Handling](#66-Exception-Handling)
+<br>6.7. [Logging](#67-Logging)
+<br>6.8. [Internationalisation](#68-Internationalisation)
+<br>6.9. [Testability](#69-Testability)
+<br>6.10. [Availability](#610-Availability)
+<br>6.11. [Dependencies](#611-Dependencies)
 
 ***
 
@@ -174,40 +173,37 @@ The file system loads or saves an XML file, which can optionally contain an AML-
 # 6. Technical Concepts
 The file system loads or saves an XML file, which can optionally contain an AML-wrapper. It runs over the FAT system (on Windows).
 
-## 6.1. Persistence
-It is possible to 
-
-## 6.2. User Interface
+## 6.1. User Interface
 The programming is done by using the Editor with help of the GUI
 
-## 6.3. Ergonomics
+## 6.2. Ergonomics
 The GUI will be similar to the design of the exisiting OpenPLC User Interface, so users can quickly adapt.
 
-## 6.4. Communication with other IT Systems
+## 6.3. Communication with other IT Systems
 It might be a possiblity worth considering to integrate the System with the OpenPLC Runtime, since the Runtime uses a Web Interface and the editor is a completely different software that requires different setup.
 
-## 6.5. Deployment
+## 6.4. Deployment
 The System will either be deployed on a local host and then be accessed by the web browser or will be deployed on a cloud. This decision requires further consideration especially regarding the integration possibility from section 6.4.
  
-## 6.6. Data Validation
+## 6.5. Data Validation
 PLCXML allows transfer of programs even when they contain errors and are half-finished.
 The debugger however will warn the user of any detectable errors in the programs.
 
-## 6.7. Exception Handling
+## 6.6. Exception Handling
 When the input file is imported no other user interaction is needed for the conversion. Therefore no other exception handling is needed.
 
-## 6.8. Logging
+## 6.7. Logging
 The logging is covered by the Console. The Console will log any warnings and errors detected while saving or opening the program.
 
-## 6.9. Internationalisation
+## 6.8. Internationalisation
 GUI and the function blocks abbriviation are in English. So are any needed information like the user manual and the readme files. For this reason the software can be used internationally.
 
-## 6.10. Testability
+## 6.9. Testability
 The software is composed of different modules. These modules are tested separately. To receive an overview about the system tests the system test plan provides more information and the system test report contains all the results.
 Both documents will be created in the future.
 
-## 6.11. Availability
+## 6.10. Availability
 The software is realease under the MIT License. Some further consideraition regarding section 6.4. may take place in the future.
 
-## 6.12 Dependencies
+## 6.11 Dependencies
 The Software requires the use of an exterinal JavaScript Library called [Cytoscape](https://js.cytoscape.org/) to aid in working graphical elements.
