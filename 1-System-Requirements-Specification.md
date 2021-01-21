@@ -33,78 +33,69 @@
 	
 
 # 1. Introduction
-The PLCopen-Editor is an application for the web and is used to create programs for the Open-PLC-Runtime with a graphical user interface. The programs shall be compiled by different graphical components, based on the IEC 61131-3 standard, and shall support the two programming languages FBD (Function Block Diagram) and SFC (Sequential Function Chart). Furthermore, the PLCopen-Editor could support the languages LD (Ladder Logic), IL (Instruction List) and ST (Structured Text), but the main languages, the editor shall support, are FBD and SFC.<br>
-PLCopen XML (Extensible Markup Language, Version 7.0.3) or AML (Automation Markup Language, Version CAEX130) files shall be exported after the creation of a program. These formats shall compile the assembled components on the user interface to an executable and compatible program. PLCopen XML and AML files also shall be imported into the editor and displayed graphically.
+The PLCopen-Editor is an application for that is written in Angular 8 and runs as a front-end web-application. The main use of the editor is to create and edit PLC-Programs (Programmable Logic Controllers). The Editor shall provide a graphical user interface to create these programs and save them according to the IEC 61131-3 PLCopen XML Standards.
+The Files exported shall additionally support the AML (Automation Markup Language, Version CAEX130) standards.
+
+The goal of the program is to support the two most used programming languages in this area which are:
+FBD (Function Block Diagram): 
+"FBD Language Description WIP"
+
+SFC (Sequential Function Chart):
+"SFC Language Description WIP"
+
+Optionally the PLCopen-Editor may support the following languages:
+LD (Ladder Logic)
+IL (Instruction List)
+ST (Structured Text)<br>
+
 
 ## 1.1 Product Environment
-The PLCopen-Editor is used in automation technology for the control and regulation of processes. The programming languages LAD, FBD, AQL, ST and SFC should be supported. The focus, however, should be on the languages FBD and SFC, since these are the graphical representation for describing sequential processes. <br>
-The PLCopen-Editor can also display a program in the PLCopen XML [2] language and thus both export and import corresponding PLCopen XML. In addition, a created program can also be exported and imported as AML [3] file.<br>
-These both formats (PLCopen XML and AML) are used for the exchange between development environments. AML enables the XML-based representation of automation systems and objects  through a transfer of technical data. The PLCopen XML format contains the logical description and information about the different PLC programming languages and the program organization units (POU) created by the user within graphical information (like position and connection), functions, function blocks etc. <br>
-SFC is a graphical description of sequential processes and is used to break a process down into clearly arranged parts and to describe the control between these parts. The steps can be used independently in another IEC 61131-3 defined language. <br>
-FBD is another graphical programming language for PLC and works with a list of networks. Each network has a structure that can contain logical expressions, function block calls, jumps or return instructions.<br>
+The PLCopen-Editor is used to create programs for PLCs, which are used mostly in automation technology for the control and regulation of processes.
+The Application supports the most popular languages which were mentioned in the introduction<br>
 
 ## 1.2 Use Cases
-The users of the PLCopen-Editor shall use various functions and areas of the editor, which are summarized in the following graphic:
 
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/case_overview_diagram.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/case_overview_diagram.png" width="600" />
+To further the understanding of the application and to conclude the system requirements, the use cases from the CRS document shall be thoroughly discussed.
 
 ### 1.2.1 <UC.001>: Create PLC program
-|**Topic**|**Description**|
-|---|---|
-|**Related Business Process:**|<BP.001>:  PLC programming|
-|**Use Cases Objective:**|User wants to create a graphical PLC program. The User can choose between the programming languages FBD and SFC|
-|**System Boundary:**|Program itself is the system boundary.|
-|**Precondition:**|The GUI has to run without errors.|
-|**Postcondition on success:**|If an error occurs, an easily understandable error message should be communicated.|
-|**Involved Roles:**|User, Editor|
-|**Triggering Event:**|User opens the GUI|
+The main use of the application is to be able to graphically create a PLC program and save it as a XML file.
+This means the the user should have an arsenal of common tools which are important for creating a PLC programs such as standard functions, input and output variables and a debugger for testing the program. 
 
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/use_case_1.PNG" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/use_case_1.PNG" width="300" />
 
 ### 1.2.2 <UC.002>: Import file
-|**Topic**|**Description**|
-|---|---|
-|**Related Business Process:**|<BP.001>: PLC programming|
-|**Use Cases Objective:**|User wants to import an OpenPLC or AutomationML file to load the PLC-program|
-|**System Boundary:**|Program itself is the system boundary|
-|**Precondition:**|Imported file must be valid and without errors|
-|**Postcondition on success:**|The PLC program was loaded completely|
-|**Involved Roles:**|User, PLCopen/AML file, Importer |
-|**Triggering Event:**|User opens the GUI and want to import a file|
-
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/use_case_2.PNG" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/use_case_2.PNG" width="300" />
+Most PLC-Programs require multiple editing sessions in order to have a program that is production ready, thus importing a PLC program should be supported in the application.
+There are different ways to save a PLC Program in a file, but the application shall only support the IEC 61131-3 and AML Version CAEX130 standards.
+Before editing the imported file is checked for any errors and may get rejected if any where present.
+Because of how a PLC-XML file is structured, a file which represent a project contains multiple programs
+The Application thus shall be able to switch between the different programs contained in a project
 
 ### 1.2.3 <UC.003>: Export as PLCopen or AML
-|**Topic**|**Description**|
-|---|---|
-|**Related Business Process:**|<BP.001>: PLC programming|
-|**Use Cases Objective:**|User want to export the PLC program as PLCopen or AutomationML to exchange their program between development environments |
-|**System Boundary:**|Program itself is the system boundary|
-|**Precondition:**|Created PLC program must be without errors|
-|**Postcondition on success:**|The browser shall not be closed until the export is completed |
-|**Involved Roles:**|PLC program, Exporter|
-|**Triggering Event:**|User finished the graphical PLC program and decide to save in PLCopen or AutomationML|
-
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/use_case_3.PNG" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/use_case_3.PNG" width="300" />
+Ofcourse after finishing with editing a program the user will want to save the changes. As there is no access to the local file system from the browser, the saving changes means downloading the new edited version of the XML file
+There are no restrictions to when the saving is done.
+The program is always ready for export even if it contains error
 
 # 2. Product Requirements
-The following functionalities shall be supported by the PLCopen-editor.
+After discussing the business cases, one can conclude the following requirements:
 
 ## 2.1 /LF10/GUI Components
-The GUI shall have a homepage where the user can create or load a new project. Furthermore there shall be a page for the project overview, where the user can add new sections to the project. These sections shall then be edited in the editor and "filled" with function blocks etc.<br>
-Business cases covered: <UC.001>
-
+The GUI shall have a homepage where the user can choose to create or load a new project.
+After choosing a Program inside the project, the user is transferd to the editor page to start working.<br>
+Business cases involved: <UC.001>, <UC.002>
+The editing interface is inspired by the editor from the PLCopen Editor 
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/plcopeneditor.PNG" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/plcopeneditor.PNG" width="600" />
 
 ## 2.2 /LF20/Navigation
-The user shall navigate through his project with the help of a navigation tree. There, the user can see the project overview and its details. He should be able to switch the current location of a program.<br>
-Business cases covered: <UC.001>, <UC.002>
+Because of the way the programs are saved in the a XML file, the user shall be able navigate through his project with the help of a navigation page. There, the user can see an overview of the project and its programs. The user shall also be able to create new programs or switch to editing exisiting ones<br>
+Business cases covered: <UC.002>
 
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/navigationtree.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/navigationtree.png" width="300" />
 
 ## 2.3 /LF30/Editor
-The importer should create a graphical PLC program from the imported file. The imported format of the file has to be PLCxml or AML. Otherwise, there would occur an error message. If the file is imported completely, the user can edit the PLC program. <br>
-The supported languages shall be SFC (dt.: AS) and FDB (dt.: FUP).<br>
+The most crucial part of the application is the editor, which allows the user to edit programs.
+The editor interface shall mainly support the FBD and SFC languages and provide the user with a quickbar for common tools and a side panel to access standard function blocks.<br>
+the common tools in the quickbar are variables, debugger, save, switch to overview, 
+------------HIER AUFGEHÖRT-----------------
+
 Business cases covered: <UC.001>, <UC.002>
 
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/languages.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/languages.png" width="300" />
