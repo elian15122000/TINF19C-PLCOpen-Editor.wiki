@@ -76,12 +76,12 @@ The program is always ready for export even if it contains error
 
 # 2. Product Requirements
 After discussing the business cases, one can conclude the following requirements:
+The following screenshots are from the opensource PLCopen Editor 
 
 ## 2.1 /LF10/GUI Components
 The GUI shall have a homepage where the user can choose to create or load a new project.
 After choosing a Program inside the project, the user is transferd to the editor page to start working.<br>
 Business cases involved: <UC.001>, <UC.002>
-The editing interface is inspired by the editor from the PLCopen Editor 
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/plcopeneditor.PNG" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/plcopeneditor.PNG" width="600" />
 
 ## 2.2 /LF20/Navigation
@@ -91,10 +91,9 @@ Business cases covered: <UC.002>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/navigationtree.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/navigationtree.png" width="300" />
 
 ## 2.3 /LF30/Editor
-The most crucial part of the application is the editor, which allows the user to edit programs.
-The editor interface shall mainly support the FBD and SFC languages and provide the user with a quickbar for common tools and a side panel to access standard function blocks.<br>
-the common tools in the quickbar are variables, debugger, save, switch to overview, 
-------------HIER AUFGEHÖRT-----------------
+The most crucial part of the application is the editor.
+The editor interface shall mainly support the FBD and SFC languages and provide the user with a quickbar for common tools, a side panel to access standard function blocks and a variable interface to keep track of the variables<br>
+the common tools in the quickbar are variables, save, debug, switch to project overview.
 
 Business cases covered: <UC.001>, <UC.002>
 
@@ -105,32 +104,32 @@ The file validation shall check if the imported file is convertible and correspo
 Business cases covered: <UC.002>
 
 ## 2.5 /LF50/Variables
-The user shall be able to define variables.<br>
+The user shall be able to define variables. variables are added in the variable interface and a variable block is added from the quickbar<br>
+The user has to assign the variable block to the variable from the interface.<br>
 Business cases covered: <UC.001>
 
 ## 2.6 /LF60/Connections
-The user interface shall offer through the integration of connectors a simple and clear editing and creation of the programs with the function blocks. Therefor, the function blocks should have input and output pins. These shall be connected to each other. Also, the user should be able to create input and output variables for a function block in form of a table.<br>
+The ability to create programs graphically relies on being able to connent function blocks should through input and output pins, without having to see the code inside of each block. The user should be able to connect inputs to outputs even if that would results in errors. <br>
 Business cases covered: <UC.001>
 
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/connections.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/connections.png" width="300" />
 
 ## 2.7 /LF70/Plausibility Check
-The plausibility check shall ensure that the PLC program has a complete and correct structure. If it fails, the user should be informed. Otherwise, the machining can be continued or the program can be exported. Examples for a fail are the missing definition of the input and output variables or if two output pins are connected.<br>
+The plausibility check is an alternative to a interactive debug mode and shall ensure that the PLC program has no errors. If it fails, the user should be informed.
+Supported errors are discussing further in the Architecture Specification document
+<br>
 Business cases covered: <UC.001>, <UC.003>
 
 ## 2.8 /LF80/Exporter
-The exporter should save the created PLC program as PLCopen XML or AML file. If an error occurs, a corresponding error message should be displayed. If the export was completed successfully, the web application can be closed or continued. The exported file can be imported into the PLCopen editor or the AutomationML editor. <br>
+When exporting a project, the browser creates a new file, which is downloaded to the client's machine.<br>
+The exported file shall be importable into the PLCopen editor or the AutomationML editor. <br>
 Business cases covered:<UC.001>, <UC.003>
 
 ## 2.9 /LF90/Error Display
-The user should be informed via the user interface whether there is an error or a warning. How the display will look like will be considered in the future.<br>
+There shall be two ways to display errors.<br>
+Errors that only involves the program are usually caused by conncecting the wrong pins and this kind of errors is displayed to the user by changing the connector's color for easy identification.
+Errors that could happen during the import, export or any other time the application is running are displayed briefly through an alert message and more details are displayed in the browsers console for debugging.
 Business cases covered: <UC.001>
-
-### 2.9.1 Errors
-Errors shall popup in form of an alert, if the user wants to do something invalid, that leads to a conflict with the backend or bad logic. The user should be able to print errors in form of a logfile.
-	
-### 2.9.2 Warnings
-Warnings shall be marked in yellow with an exclamation mark, if the user could do something better. Warnings are not necessary for an export and are accepted. They are no real errors.
 
 # 3. Non-functional Requirements
 This section describes the already known non-functional requirements for the product. 
@@ -138,29 +137,13 @@ This section describes the already known non-functional requirements for the pro
 ## 3.1 /NF10/Usability	
 The software should support a graphical user interface. It should be designed clearly and be easy to use, so that users can use the web application without difficulty even the first time they use it. 
 
-### 3.1.1 <UC.001>: Create PLC program	
-The user wants to create a graphical PLC program. Therefor, he can choose the option "create new program" or just click the "+" in the window. He can choose between the programming languages FBD and SFC.
-
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/languages.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/languages.png" width="300" />
-
-<br>
-
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/navigationtree.png" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/navigationtree.png" width="300" />
-
-### 3.1.2 <UC.002>: Import file	
-The user wants to import an OpenPLC or AutomationML  file to load the PLC-program. By clicking on the option "import program", a popup window of the file browser should appear, where the user can choose the existing program he wants to import.
-
-### 3.1.3 <UC.003>: Export as PLCopen XML or AML
-The user want to export the PLC program as  PLCopen or AutomationML to exchange their program between development environments. By clicking on the option "export program", a dialog should appear where the user can choose one of the formats PLCopen XML or AML.
-	
 ## 3.2 /NF20/License	
 The software shall be published under the MIT license. [1] 
 
 ## 3.3 /NF30/System Environment
-The editor shall be a browser application and shall be programmed with the help of the framework ANGULAR.  It should work for the browsers (versions) Chrome 86.0.4240.183, Firefox 82.0.2 and Edge 85.0.564.63. The backend shall be based on NodeJS.
+The editor shall be a browser application and shall be programmed with the help of the framework ANGULAR.  It should work for the browsers (versions) Chrome 86.0.4240.183, Firefox 82.0.2 and Edge 85.0.564.63. There is no backend or runtime planned.
 
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/filesystem.PNG" data-canonical-src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/filesystem.PNG" width="300" />
-
+------------HIER AUFGEHÖRT----------
 # 4. Product Data
 In the following, the product data is described.
 	
