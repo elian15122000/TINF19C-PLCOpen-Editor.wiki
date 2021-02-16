@@ -33,7 +33,7 @@
 	
 
 # 1. Introduction
-The PLCopen-Editor is an application for that is written in Angular 8 and runs as a front-end web-application. The main use of the editor is to create and edit PLC-Programs (Programmable Logic Controllers). The Editor shall provide a graphical user interface to create these programs and save them according to the IEC 61131-3 PLCopen XML Standards.
+The PLCopen-Editor is an application for creating and editing PLCopen Programs that is written in Angular 8 and runs as a front-end web-application. The main use of the editor is to create and edit PLC-Programs (Programmable Logic Controllers). The Editor shall provide a graphical user interface to create these programs and save them according to the IEC 61131-3 PLCopen XML Standards.
 The Files exported shall additionally support the AML (Automation Markup Language, Version CAEX130) standards.
 
 The goal of the program is to support the two most used programming languages in this area which are:
