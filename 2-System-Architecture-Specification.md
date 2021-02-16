@@ -28,8 +28,8 @@
 ***
 
 # 1. Introduction
-This document provides a high-level overview and explains the architecture of the PLC Editor as a Web Application
-The SAS defines the architectural concept, the system design, supported modules and the technical concepts.
+This document provides an overview on the architecture of the PLC Editor as a Web Application written in Angular 8.<br>
+For a brief explanation on what the PLC-editor is. Read the introduction from the higher level documents SRS and CRS.
 
 ## 1.1. Glossar
 * **PLC** – Programmable Logic Controller
@@ -41,6 +41,24 @@ The SAS defines the architectural concept, the system design, supported modules 
 
 
 # 2. System Overview
+
+The following section is a quick review of the list of requirements from the SRS document. By examining the requirements it's possible to conclude a general workflow of the system.
+
+List of Requirements:<br>
+**/LF10/GUI Components**:
+Since the GUI is where the user will be spending most of their time, this component shall be broken down to smaller parts for easier management of the workflow.
+The GUI shall be split into:<br>
+**the Homepage**: Where the user uploads or create projects and select a program to work on.
+**the editor interface**: Where the actual editing of the programs happens.<br>
+
+**/LF20/Navigation**:
+A PLC Project consists of multiple programs inside one big file.
+Each program in the PLC Project is contained inside a POU, so when a project is uploaded to system, these POUs are read separately and the user have the option to edit each one of these programs.
+Finally when the editing is done, the user has the option to download the edited project.
+
+**/LF30/Editor**:
+The editor only have to support FBD and SFC
+ 
 
 The System work as follows:
 The user starts in the client by either creating a new project or uploads an existing one to the server.
