@@ -57,8 +57,29 @@ Each program in the PLC Project is contained inside a POU, so when a project is 
 Finally when the editing is done, the user has the option to download the edited project.
 
 **/LF30/Editor**:
-The editor only have to support FBD and SFC
- 
+The editor only have to support FBD and SFC.
+When the user enters the Editor, a program from the uploaded Project is loaded as graphical elements displayed on the screen.
+The user shall be able to move these elements around and connect or disconnect them.
+After the editing is finished, the user shall be able to save changes to the program.
+
+**/LF40/File Validation**:
+When the user uploads the file, it shall be checked for validity.
+Uploaded files shall submit to the PLCopen IEC 61131-3 Standard.
+
+**/LF50/Variables**:
+PLC-Programs support variables, and they shall be created inside the editor
+
+**/LF70/Plausibilty Check**:
+**This requirement should be debated again**
+
+**/LF80/Exporter**:
+On the navigation page, whether the user made changes to their project or not, the user shall be able to export the uploaded project and download it as a xml file.
+For this an export wizard is required.
+
+**/LF90/Error Display**:
+If the program encounters any problem, the user shall be notified with an alert via the browser.
+**Depending on /LF70/, additional Error display mechanisms are required**
+
 
 The System work as follows:
 The user starts in the client by either creating a new project or uploads an existing one to the server.
