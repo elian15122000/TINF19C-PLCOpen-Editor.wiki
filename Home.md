@@ -1,9 +1,12 @@
 # PLCOpen-Editor
 
-Welcome to the repository of the Web PLCOpen-Editor!
 
 
+<div align="center">
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Logo.png" width=200>
+</div>
+
+## Welcome to the repository of the Web PLCOpen-Editor!
 
 This is a student project developed at Baden-Wuerttemberg Cooperative State University (DHBW) Stuttgart and supervised by Markus Rentschler and Christian Holder.
 <br>
