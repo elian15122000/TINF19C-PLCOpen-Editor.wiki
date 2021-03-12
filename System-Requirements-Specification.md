@@ -143,7 +143,6 @@ The software shall be published under the MIT license. [1]
 ## 3.3 /NF30/System Environment
 The editor shall be a browser application and shall be programmed with the help of the framework ANGULAR.  It should work for the browsers (versions) Chrome 86.0.4240.183, Firefox 82.0.2 and Edge 85.0.564.63. There is no backend or runtime planned.
 
-------------HIER AUFGEHÖRT----------
 # 4. Product Data
 In the following, the product data is described.
 	
