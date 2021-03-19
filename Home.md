@@ -1,4 +1,4 @@
-# DHBW PLC on Angular
+#PLC on Angular
 
 
 
