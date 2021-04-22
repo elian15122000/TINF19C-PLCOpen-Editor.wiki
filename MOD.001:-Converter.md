@@ -15,3 +15,5 @@
 9. Appendix
 
 # <a name="Scope"></a>Scope
+The Module Documentation (MOD) describes the architecture and the main features of the converter. It also describes the module test including the results. If there are some risks related to the module itself, they shall be noted and commented within this document. 
+The converter is responsible for import and export. It shall be able to read XML files and convert them into graphical objects, and also create an XML file based on the displayed elements.  
