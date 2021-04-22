@@ -3,7 +3,7 @@
 * [System Architecture Specification](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/2.-System-Architecture-Specification)
 * Module Documentation
     * [Converter](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/MOD.001:-Converter)
-    * [Editor]()
-    * [Navigator]()
+    * [Editor](#)
+    * [Navigator](#)
 * [Systemtestplan](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan)
 * [Read Me](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/Read-Me)
