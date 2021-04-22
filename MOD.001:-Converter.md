@@ -77,8 +77,18 @@ The module is one of the most important parts of the PLCOpen-Editor, as errors i
 
 # <a name="ModuleTest"></a>7. Module Test
 ## <a name="Testplan"></a>7.1. Component Testplan
+| Test-ID  |   Feature ID  |  Test Specification |
+|----------|:--------------|:-------------------:|
+|          |               |                     |
+|          |               |                     |
+
 ## <a name="Testreport"></a>7.2. Component Testreport
 
+
+| Test-ID  |  Pass/Fall |  Test Observation | Date | Tester |
+|----------|:----------:|:-----------------:|:----:|:------:|
+|          |            |                   |      |        |
+|          |            |                   |      |        |
 # <a name="Summary"></a>8. Summary
 
 # <a name="Appendix"></a>9. Appendix
