@@ -19,11 +19,11 @@ The Module Documentation (MOD) describes the architecture and the main features 
 The converter is responsible for import and export. It shall be able to read XML files and convert them into graphical objects, and also create an XML file based on the displayed elements.  
 
 # <a name="Definitions"></a>Definitions
-<b>FBD</b> Function Block Diagram <br>
-<b>SFC</b> Sequential Function Chart <br>
-<b>LD</b> Ladder Diagram <br>
-<b>POU</b> Programming Organization Unit <br>
-<b>FB</b> Function Blocks <br>
-<b>XML</b> Extensible Markup Language <br>
-<b>XSD</b> XML Schema Definition <br>
-<b>DOM</b> Document Object Model <br>
+<b>FBD</b> Function Block Diagram <br><br>
+<b>SFC</b> Sequential Function Chart <br><br>
+<b>LD</b> Ladder Diagram <br><br>
+<b>POU</b> Programming Organization Unit <br><br>
+<b>FB</b> Function Blocks <br><br>
+<b>XML</b> Extensible Markup Language <br><br>
+<b>XSD</b> XML Schema Definition <br><br>
+<b>DOM</b> Document Object Model <br><br>
