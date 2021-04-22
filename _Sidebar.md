@@ -1,9 +1,9 @@
-* Home [test](www.google.com)
-* System Requirements Specification
-* System Architecture Specification
+* [Home](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki)
+* [System Requirements Specification] (https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification)
+* [System Architecture Specification] (https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/2.-System-Architecture-Specification)
 * Module Documentation
-    * Converter
-    * Editor 
-    * Navigator
-* Systemtestplan
-* Read Me
+    * [Converter] ()
+    * [Editor] ()
+    * [Navigator] ()
+* [Systemtestplan] (https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan)
+* [Read Me] (https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/Read-Me)
