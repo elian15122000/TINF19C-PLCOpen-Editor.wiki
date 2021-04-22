@@ -5,9 +5,9 @@
     2. [Requirements](#Requirements)
     3. [Module Context](#ModuleContext)
 4. [Analysis](#Analysis)
-5. Design
-6. Implementation
-    1. Risks
+5. [Design](#Design)
+6. [Implementation](#Implementation)
+    1. [Risks](#Risks)
 7. Module Test
     1. Component Testplan
     2. Component Testreport
@@ -53,3 +53,25 @@ The converter is triggered when the user uploads a file. Before the import start
 The main task is to convert the XML into objects that represent the graphical blocks. The blocks are divided into categories: FBD Objects, SFC Objects, LD Objects and Common Objects.  The challenge is to find the building blocks with their associated information and store them as objects. The DOM parser is used for the conversion. The specification in the XSD file is used to find the concrete information. For the conversion the DOM parser is used. 
 To ensure that the values in the XML are always up-to-date, the changes to the graphic objects must be transferred directly into the XML. This requires functionalities in the converter that update the information in the XML with every change. In this way, no changes will be lost. 
 A further task of the module is the export. For this the graphical objects have to be converted back into an XML file. Each object has an XML, which are merged into one XML file. The XML is generated according to the XML specification. The file can be exported.
+
+# <a name="Design"></a>5. Design
+The module consists of multiple classes, which all have their own responsibilities and shall be described below.
+<b>Class: ImportService</b>
+The class ImportService is located at ./SOURCE/src/app/services/import.service.ts. It is responsible for importing an uploaded xml-file. The upload of the file is executed in a fileUpload-method by a FileReader. The import of the file is executed in a method named uploadProject. Therefore, the uploaded xml-file is parsed into a DOM, so that the xml-file can be easily split into individual pous. Afterwards the pous are split into a fileHeader, a contentHeader and instances. All this information is pushed into another class called ProjectService, where the xml-file of the project will be stored. 
+<b>Directory: Models </b>
+Models is a directory which is located at ./SOURCE/src/app/models. It contains several classes of the different objects. These are grouped into further directories called commonObjects, fbdObjects, ldObjects and sfcObjects. So each object existing in the languages FBD and SFC is represented by its own class. In each class there are all properties, that are required for the correspondent objects to be able to illustrate them.  For example the object Jump has the properties localId, height, width, label, position and connectionPointIn. In the constructor of the class the required information of the imported xml-file is read. This action is executed by methods like getElementsByTagName and getAttribute. The information of the xml-file is furthermore transferred into a variable of type Node. This is necessary to be able to illustrate the object. In case there isn’t an imported xml-file, so if a new project is created, a xml-file will be created in the constructor. The created xml-file is then parsed into a DOM and stored in a variable. 
+
+
+
+# <a name="Implementation"></a>6. Implementation
+The implementation follows the design described in chapter 5. TypeScript was used as the programming language, as the module is in the context of an angular project. 
+<b>Class: ImportService</b>
+As described in chapter 5 the class ImportService consists of two methods. One of them is fileUpload(event: Event): void. The parameter of this method is the event, which is triggered, when a file is uploaded by the file upload button that is implemented in the html file. The uploaded file is then written into a variable named xmlFile. Furthermore the method uploadProject(): void is called in this method, which shall be explained next. 
+The method uploadProject():void does not have any parameters. It uses the variable xmlFile, which is declared in the class and written in the method fileUpload. As described in chapter 5 the variable xmlFile is parsed into a DOM by the DOMParser class and afterwards get split into the different parts, which then get pushed into lists of the class ProjectService. 
+<b>Directory: Models </b>
+All of the classes in the Models directory follow the same structure. They all have a method, which in most cases is called createXML(): void. It does not have any parameters. It creates a string containing default values of a xml of the specific object. This string gets parsed into a DOM by the class DOMParser and gets then written into the variable xml. This method gets called if the transferred xml-file in the constructor is empty. If the xml-file is not empty, all information of the xml-file gets read and written into the properties of the class. 
+
+
+## <a name="Risks"></a>6.1. Risks
+The module is one of the most important parts of the PLCOpen-Editor, as errors in this module will lead to the inability of working with an imported file on the one hand and saving/ exporting a project on the other hand. So handling the risk of this module is very important. If the import or export is not working, it is important to provide an accurate error message to the user, so that he or she can adjust the problem. However, to avoid an error it is important to test the converter carefully. 
+
