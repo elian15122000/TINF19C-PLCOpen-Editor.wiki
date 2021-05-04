@@ -49,7 +49,7 @@ The navigator and the boxes for the projects are the most important components o
 
 
 # <a name="Analysis"></a>4. Analysis
-Nodes (function blocks) and Edges (connections or connecting lines) can be reloaded via a button in the graph. They are displayed alone. All nodes are rectangular and have an input and output pin. If a node is clicked, a selection list appears above the graph, which shows all existing connections of the selected node. This list can be edited so that any node can be connected to any existing node. If there are changes to a node or edge, the graph is updated without reloading the page.
+
 
 # <a name="Design"></a>5. Design
 
