@@ -49,10 +49,15 @@ The navigator and the boxes for the projects are the most important components o
 
 
 # <a name="Analysis"></a>4. Analysis
-
+The Navigator is permanently used by the user. As mentioned in the previous sections, he can navigate through it on the page, create and open projects. The navigator also takes the user to the editor and back to the homepage. For this purpose, various Angular components including Routes were created, from which the functionality of the Navigator emerges. Components, in which the navigator accesses, are the component for the homepage, the one for the about page, the one for the user manual page, the one for the project overview and the one for the editor. Through the routes, which are defined in the typescript file app-routing.module.ts, the navigator can assign and handle the correct links to the respective components in the frontend, e.g. through an href attribute or a routerLink attribute. 
+The navigation bar is also a separate component that has been inserted into all other components concerned, so that programming effort is saved and clarity is guaranteed. 
 
 # <a name="Design"></a>5. Design
+<b>Div-Container: Card</b><br>
+The Card div container is located in the OpenPLC-UI/src/app/homepage folder in the home.component.html file. It is responsible for navigation to a new project, opening a project and the user manual and defines their frames and buttons for redirection. Accordingly, it appears three times in total. The design of the map (previously also called box) and its content for buttons and labels is based on the CSS framework Bootstrap (Verision 4.3.1). Also, a hover effect for the map was added manually. If the button on the Open Project or Create Project card is pressed, a Bootstrap modal appears with all the other forms needed to proceed. Again, attention has been paid to the design so that it is consistent and uncluttered. The modal can also be closed, which takes you back to the homepage. All the above functions and components are responsive. For this, the correct use of rows and cols of Bootstrap was already enough.
 
+<b>Angular Component: Navigation</b><br>
+The Navigation Bar (Angular component) is located in the OpenPLC-UI/src/app/navigation folder and has a plain gray color. It is also based on Bootstrap. Since the responsive variant did not fit the design of the page here, a second Navigation Bar was added, which is only displayed from a window width of less than 800 pixels. The customized navigation bar has a pop-up menu, which is especially suitable for devices with a small resolution. The colors and links have not been changed. If the window width is greater than 800 pixels, it is no longer displayed, but the normal Navigation Bar is. For these conditions media queries were built into the CSS code of the component. In general, the Navigation Bar can be used to go back to the Home page or to go to the About page. It is visible in all components and pages at the top. An exception is the editor, from which you can only go back to the home page. Here the link to the About page 
 
 # <a name="Implementation"></a>6. Implementation
 The implementation follows the design described in chapter 5. TypeScript was used as the programming language, as the module is in the context of an angular project. 
