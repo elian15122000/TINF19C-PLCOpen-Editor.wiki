@@ -5,6 +5,5 @@
     * [MOD.001: Converter](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/MOD.001:-Converter)
     * [MOD.002: Navigator](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/MOD.002:-Navigator)
     * [MOD:003: Editor](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/Editor)
-    * [MOD.004: Graph](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/MOD.004:-Graph)
 * [Systemtestplan](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan)
 * [Read Me](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/Read-Me)
