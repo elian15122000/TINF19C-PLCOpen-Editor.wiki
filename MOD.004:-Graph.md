@@ -14,6 +14,15 @@
 8. [Summary](#Summary)
 9. [Appendix](#Appendix)
 
+
+**Table of Revision**
+
+
+| Author       |  Comment      |  Date        | Version|
+|--------------|:-------------:|:------------:|:------:|
+|Mouaz Tabboush|Updated Content|May 11, 2021  |1.0     |
+|Elian Yildirim|Initial Version|April 27, 2021|0.1     |   
+
 # <a name="Scope"></a>1. Scope
 The Module Documentation (MOD) describes the architecture and the main features of the converter. It also describes the module test including the results. If there are some risks related to the module itself, they shall be noted and commented within this document. 
 The graph is responsible for the processing and connections of the individual building blocks. It shall be able to create the program fundamentally via the UI. It's based on the library <a href="https://swimlane.github.io/ngx-graph/">ngx-graph</a> from Swimlane.
