@@ -18,6 +18,7 @@
 |--------------|:-------------:|:------------:|:------:|
 |Leonie de Santis|Write Chapter 1-4|April 22, 2021 |0.1 |
 |Franziska Kopp|Write Chapter 5+6|April 22, 2021|0.2 |
+|Franziska Kopp, Leonie de Santis | Write Chapter 7 |  May 13, 2021 |0.3 |
 
 # <a name="Scope"></a>1. Scope
 The Module Documentation (MOD) describes the architecture and the main features of the converter. It also describes the module test including the results. If there are some risks related to the module itself, they shall be noted and commented within this document. 
