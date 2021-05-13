@@ -7,7 +7,6 @@
 4. [Analysis](#Analysis)
 5. [Design](#Design)
 6. [Implementation](#Implementation)
-    1. [Risks](#Risks)
 7. [Module Test](#ModuleTest)
     1. [Component Testplan](#Testplan)
     2. [Component Testreport](#Testreport)
@@ -16,8 +15,8 @@
 
 | Author | Comment | Date | Version|
 |--------------|:-------------:|:------------:|:------:|
-|Elian Yildirim|Write Chapter 1-6|May 05, 2021 |0.1 |
-|Elian Yildirim | Write Chapter 7 |  May 13, 2021 |0.2 |
+|Elian Yildirim|Write Chapter 1-5|May 05, 2021 |0.1 |
+|Elian Yildirim | Write Chapter 6-9 |  May 13, 2021 |1.0 |
 
 # <a name="Scope"></a>1. Scope
 The Module Documentation (MOD) describes the architecture and the main features of the converter. It also describes the module test including the results. If there are some risks related to the module itself, they shall be noted and commented within this document.<br>
@@ -66,8 +65,6 @@ The Navigation Bar (Angular component) is located in the OpenPLC-UI/src/app/navi
 
 # <a name="Implementation"></a>6. Implementation
 The implementation follows the design described in chapter 5. TypeScript was used for the routes, HTML, Bootstrap and CSS were used for the design and input. For the homepage, the class "card" from bootstrap was used to design the three cards for "open project", "create new project" and "user manual". Also, the modals that open up by clicking for example on "create new project" or "open project" are based on bootstrap. The whole structure is based on bootstrap's rows and cols so that the website is responsive, like the navigation bar. The navigation bar displays in relation to the browser window width the kind of the navigation with the help of media queries in the navigation component.
-
-## <a name="Risks"></a>6.1. Risks
 
 
 # <a name="ModuleTest"></a>7. Module Test
