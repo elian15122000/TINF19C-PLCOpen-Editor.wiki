@@ -108,7 +108,7 @@ This module is responsible for converting an imported xml-file into variables, s
 # <a name="Appendix"></a>9. Appendix
 ## 9.1. References
 ## 9.2. Module Test Cases 
-## <a name="TS3_1">7.1 Results of Testcase <TC-003-1: Import empty file>
+### <a name="TS3_1">9.2.1 Results of Testcase <TC-003-1: Import empty file>
 
 | Testcase ID  |    TC-003-1   | 
 |----------|:-------------------|
@@ -130,7 +130,7 @@ This module is responsible for converting an imported xml-file into variables, s
 
 <hr>
 
-## <a name="TS3_2">7.2 Results of Testcase <TC-003-2: Import corrupted file>
+### <a name="TS3_2">9.2.2 Results of Testcase <TC-003-2: Import corrupted file>
 
 | Testcase ID  |    TC-003-2   | 
 |----------|:-------------------|
@@ -152,7 +152,7 @@ This module is responsible for converting an imported xml-file into variables, s
 
 <hr>
 
-## <a name="TS3_3">7.3 Results of Testcase <TC-003-3:  Exchange between development environments>
+### <a name="TS3_3">9.2.3 Results of Testcase <TC-003-3:  Exchange between development environments>
 
 | Testcase ID  |    TC-003-3   | 
 |----------|:-------------------|
@@ -176,7 +176,7 @@ This module is responsible for converting an imported xml-file into variables, s
 
 <hr>
 
-## <a name="TS3_4">7.4 Results of Testcase <TC-003-4: Import valid file>
+### <a name="TS3_4">9.2.4 Results of Testcase <TC-003-4: Import valid file>
 
 | Testcase ID  |    TC-003-2   | 
 |----------|:-------------------|
