@@ -59,7 +59,7 @@ In addition, you can always see the name of the project or product including ver
 <br>
 On the homepage you can click on three boxes. Through them you can create a new project, upload and open an existing project or access the user manual. If you decide to create a new project an input opens, where you can enter the project name and open it. If you click the button to open an existing project, you can upload a file to open it. 
 <br>
-<img height=500 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/pouOverview.png">
+<img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/pouOverview.png">
 <br>
 If a project is opened, you can see the overview with the different POUs (programs). There you can add a new POU, delete an existing pou, or export your project by clicking the button 'export'. Furthermore you can change to another project by clicking the button 'Open another project'. If you decide to add a new POU, you will be asked to enter a name, the type and the language of the POU. For a language you can choose between Sequential Function Chart(SFC) and Function Block Diagram (FBD). For a type you can choose between programm, function and function block. To open a POU and therefore get to the editor you simply have to click on the name of the POU.
 
@@ -74,7 +74,7 @@ While editing you can press the button with the save icon to save your current v
 
 ## <a name="addFB"></a>6.1. Adding a function block
 <br>
-<img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Library.png">
+<img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Library.png">
 <br>
 On the right side in the library choose a function block you want to add. By clicking 'add to the editor' it will appear on the left side in the editor. By using drag and drop you can move the position of the function block within the editor.
 
