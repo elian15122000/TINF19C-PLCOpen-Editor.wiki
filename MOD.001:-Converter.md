@@ -93,10 +93,10 @@ The module is one of the most important parts of the PLCOpen-Editor, as errors i
 
 
 | Test-ID  |  Pass/Fail |  Test Observation | Date | Tester |
-|----------|:----------:|:-----------------:|:----:|:------:|
+|----------|:----------:|:-----------------|:----:|:------:|
 | TC-003-1 |    PASS        |               |  11.05.2021    |   Leonie de Santis, Franziska Kopp     |
 | TC-003-2 |       FAIL     |     If the syntax of the xml-file is corrupt the program will answer with an error message. But if the xml-file doesn't follow the xsd-schema, there is no error message and the test fails.   |   11.05.2021   |   Leonie de Santis, Franziska Kopp  |  
-|TC-003-3 |  PASS | 07.05.2021   |  Leonie de Santis, Franziska Kopp
+|TC-003-3 |  PASS | | 07.05.2021   |  Leonie de Santis, Franziska Kopp
 # <a name="Summary"></a>8. Summary
 
 # <a name="Appendix"></a>9. Appendix
