@@ -12,7 +12,6 @@
     1. [Component Testplan](#Testplan)
     2. [Component Testreport](#Testreport)
 8. [Summary](#Summary)
-9. [Appendix](#Appendix)
 
 
 **Table of Revision**
@@ -22,6 +21,7 @@
 |--------------|:-------------:|:------------:|:------:|
 |Elian Yildirim|Initial Version|April 27, 2021|0.1     |
 |Mouaz Tabboush|Updated Content|May 11, 2021  |1.0     |   
+|Mouaz Tabboush|finished testcases and summary|May 11, 2021  |1.1     |   
 
 # <a name="Scope"></a>1. Scope
 The Module Documentation (MOD) describes the architecture and the main features a Module. If there are some risks related to the module itself, they shall be noted and commented within this document.
@@ -142,7 +142,11 @@ The following problems could arrise with the editor.
 | TC-002-1|     FAIL    |                   |      |     MOUAZ TABBOUSH   |
 |TC-002-2 |     FAIL   |                   |      |      MOUAZ TABBOUSH  |
 |TC-002-3 |     PASS   |                   |      |      MOUAZ TABBOSU  |
+
 # <a name="Summary"></a>8. Summary
 
-# <a name="Appendix"></a>9. Appendix
+This Module utilitzes the Ngx-Graph library to render date from the imported XML file.
+In addition it allows the user to edit the data imported to create new programs or extend existing ones.
+The Module is can be improved further in terms of usability and functionality.
+The Module also still has alot of bugs and testcases to fix.
 
