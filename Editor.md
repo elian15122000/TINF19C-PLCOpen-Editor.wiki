@@ -145,7 +145,7 @@ The following problems could arrise with the editor.
 
 # <a name="Summary"></a>8. Summary
 
-This Module utilitzes the Ngx-Graph library to render date from the imported XML file.
+This Module utilitzes the Ngx-Graph library to render data from the imported XML file.
 In addition it allows the user to edit the data imported to create new programs or extend existing ones.
 The Module is can be improved further in terms of usability and functionality.
 The Module also still has alot of bugs and testcases to fix.
