@@ -143,11 +143,11 @@ The Navigator provides the framework for the entire application and ensures that
 
 <hr>
 
-### <a name="TS1_3">9.1.3 Results of Testcase <TC-001-3: Go back to homepage>
+### <a name="TS1_3">9.1.3 Results of Testcase <TC-001-3: Routes>
 
 | Testcase ID  |    TC-001-3   | 
 |----------|:-------------------|
-|Testcase Name|Go back to homepage|
+|Testcase Name|Routes|
 |Req.-ID|LF10, LF20|
 |Test Setup|No test file needed|
 
@@ -158,10 +158,14 @@ The Navigator provides the framework for the entire application and ensures that
 | 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser on localhost:4200|
 | 2 | Go to new page by opening or creating new project | New page opens up |Project overview opens up after creating new project|
 | 3 | Click home icon on navigation bar | Homepage appears |Homepage opens up (navigates back to home)|
+| 4 | Click 'about' on navigation bar | About page appears |About page opens up |
+| 5 | Click home icon on navigation bar | Homepage appears |Homepage opens up again|
+| 6 | Click on 'user manual' button | User manual appears  |User manual opens up |
 
 <b>Tester: </b>Elian Yildirim<br><br>
 <b>Date: </b>02.05.2020<br><br>
 <b>Testcase result: </b>PASS
+
 
 <hr>
 
