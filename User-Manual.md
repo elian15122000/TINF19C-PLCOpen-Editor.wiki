@@ -91,4 +91,4 @@ Click the '+'-button to add a new variable. There you can set a name, a class, a
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/connections.png">
 <br><br>
-Click on the element, you want to add a connection. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. 
+Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. 
