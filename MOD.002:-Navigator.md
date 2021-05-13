@@ -96,6 +96,8 @@ The Navigator provides the framework for the entire application and ensures that
 
 # <a name="Appendix"></a>9. Appendix
 
+Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan">TINF19C PLCOpen-Editor STP</a>
+
 ## 9.1 Module Test Cases
 
 ### <a name="TS1_1">9.1.1 Results of Testcase <TC-001-1: Create new project>
