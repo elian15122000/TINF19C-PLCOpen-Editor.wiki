@@ -108,4 +108,90 @@ This module is responsible for converting an imported xml-file into variables, s
 # <a name="Appendix"></a>9. Appendix
 ## 9.1. References
 ## 9.2. Module Test Cases 
+## <a name="TS3_1">7.1 Results of Testcase <TC-003-1: Import empty file>
 
+| Testcase ID  |    TC-003-1   | 
+|----------|:-------------------|
+|Testcase Name|Import empty file|
+|Req.-ID|LF40|
+|Test Setup|emptyXML.xml is uses as test file|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:-----|
+| 1 |Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser on localhost:4200|
+| 2 | Click on button "Open Project"| Modal opens up with file upload and submit| Modal opens as expected|
+| 3 | Upload the empty xml-file and submit| Alert opens up and redirects to the homepage| Alert with "The uploaded file is empty or corrupted! Please upload another file." appers and redirects the user to the homepage|
+
+<b>Tester: </b>Leonie de Santis / Franziska Kopp<br><br>
+<b>Date: </b>11.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+## <a name="TS3_2">7.2 Results of Testcase <TC-003-2: Import corrupted file>
+
+| Testcase ID  |    TC-003-2   | 
+|----------|:-------------------|
+|Testcase Name|Import corrupted file|
+|Req.-ID|LF40|
+|Test Setup|corruptedXML.xml is used as test file|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:-----|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200| Homepage opens up and all components can be seen| Homepage opens up and all components can be seen |
+| 2 | Click on button "Open project"| Modal opens up with file upload and submit button| Modal opens as expected|
+| 3 | Select a corrupted xml-file and submit| An alert opens up, that the xml might be corrupted and redirects to the homepage|If the syntax of the xml-file is corrupted the program will answer with an error message. But if the xml-file doesn't follow the xsd-schema, there is no error message and the test fails. |
+
+<b>Tester: </b>Leonie de Santis / Franziska Kopp<br><br>
+<b>Date: </b>11.05.2020<br><br>
+<b>Testcase result: </b>FAIL
+
+<hr>
+
+## <a name="TS3_3">7.3 Results of Testcase <TC-003-3:  Exchange between development environments>
+
+| Testcase ID  |    TC-003-3   | 
+|----------|:-------------------|
+|Testcase Name| Exchange between development environments|
+|Req.-ID|LF40, LF80|
+|Test Setup | plc.xml|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:-----|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200| Homepage opens up and all components can be seen|Homepage opens up and all components can be seen|
+| 2 | Click on button "Open project"| Modal opens up with file upload and submit button| Modal opens as expected|
+| 3 | Select a valid xml-file and submit| Project overview opens up|Project overview opens as expected and shows the list of pous|
+| 4 | Click on button "Export"| xml-file gets exported| xml-file gets exported|
+| 5 | Import this xml-file in another development environment |The programm is importable| The program was able to load and display the elements|
+
+<b>Tester: </b>Leonie de Santis / Franziska Kopp<br><br>
+<b>Date: </b>07.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+## <a name="TS3_4">7.4 Results of Testcase <TC-003-4: Import valid file>
+
+| Testcase ID  |    TC-003-2   | 
+|----------|:-------------------|
+|Testcase Name|Import valid file|
+|Req.-ID|LF40|
+|Test Setup|plc.xml is used as test file|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:-----|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200| Homepage opens up and all components can be seen| Homepage opens up and all components can be seen |
+| 2 | Click on button "Open project"| Modal opens up with file upload and submit button| Modal opens as expected|
+| 3 | Select a valid xml-file and submit| Project overview opens up|Project overview opens as expected and shows the list of pous |
+
+<b>Tester: </b>Leonie de Santis / Franziska Kopp<br><br>
+<b>Date: </b>11.05.2020<br><br>
+<b>Testcase result: </b>PASS
