@@ -87,7 +87,7 @@ The module is one of the most important parts of the PLCOpen-Editor, as errors i
 |----------|:--------------|:--------------------|
 | TC-003-1 |       LF40        |     This test is done from a black-box-view. This test verifies that empty files cannot be imported.                |
 | TC-003-2   |    LF40           |            This test ist done from a black-box-view. This test verifies that corrupt files cannot be imported.    |
-| TC-003-3 | LF80 | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
+| TC-003-3 | LF40, LF80 | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
 
 
 # <a name="Testreport"></a>7.2. Component Testreport
