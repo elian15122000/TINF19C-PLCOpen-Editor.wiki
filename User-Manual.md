@@ -10,6 +10,11 @@
 |Franziska Kopp|Create|May 13, 2021 |1.0 |
 
 # 1. Glossar
+<b>FBD</b> Function Block Diagram <br><br>
+<b>SFC</b> Sequential Function Chart <br><br>
+<b>POU</b> Programming Organization Unit <br><br>
+<b>FB</b> Function Blocks <br><br>
+<b>XML</b> Extensible Markup Language <br><br>
 
 # 2. Introduction
 
