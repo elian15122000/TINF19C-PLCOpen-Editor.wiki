@@ -14,6 +14,11 @@
 8. [Summary](#Summary)
 9. [Appendix](#Appendix)
 
+| Author | Comment | Date | Version|
+|--------------|:-------------:|:------------:|:------:|
+|Elian Yildirim|Write Chapter 1-6|May 05, 2021 |0.1 |
+|Elian Yildirim | Write Chapter 7 |  May 13, 2021 |0.3 |
+
 # <a name="Scope"></a>1. Scope
 The Module Documentation (MOD) describes the architecture and the main features of the converter. It also describes the module test including the results. If there are some risks related to the module itself, they shall be noted and commented within this document.<br>
 The navigator includes a gray bar with links to the Home and About pages, which can be found on every subpage. In addition, on the Home page there are three large boxes through which you can create a new project, open it or read the User Manual. 
@@ -68,18 +73,139 @@ The implementation follows the design described in chapter 5. TypeScript was use
 # <a name="ModuleTest"></a>7. Module Test
 ## <a name="Testplan"></a>7.1. Component Testplan
 | Test-ID  |   Feature ID  |  Test Specification |
-|----------|:--------------|:-------------------:|
-|          |               |                     |
-|          |               |                     |
+|----------|:--------------|:--------------------|
+| TC-001-1  | LF10, LF20 | This test is done from a black-box-view. This test verifies that new projects can be created |
+| TC-001-2  | LF10, LF20 | This test is done from a black-box-view. This test verifies that existing projects can be opened |
+| TC-001-3  | LF10, LF20 | This test is done from a black-box-view. This test verifies that it's always possible to navigate back to the homepage |
+| TC-001-4  | LF10, LF20 | This test is done from a black-box-view. This test verifies that it's not possible to directly refresh the page while working on project |
+| TC-001-5  | LF10, LF20 | This test is done from a black-box-view. This test verifies that it's not possible to delete a POU directly by mistake |
 
 ## <a name="Testreport"></a>7.2. Component Testreport
 
 
-| Test-ID  |  Pass/Fall |  Test Observation | Date | Tester |
-|----------|:----------:|:-----------------:|:----:|:------:|
-|          |            |                   |      |        |
-|          |            |                   |      |        |
+| Test-ID  |  Pass/Fail |  Test Observation | Date | Tester |
+|----------|:-----------|:------------------|:-----|:------|
+| TC-001-1 | PASS |                   | 02.05.2021 | Elian Yildirim |
+| TC-001-2 | PASS |                   | 02.05.2021 | Elian Yildirim |
+| TC-001-3 | PASS |                   | 02.05.2021 | Elian Yildirim |
+| TC-001-4 | PASS |                   | 02.05.2021 | Elian Yildirim |
+| TC-001-5 | PASS |                   | 02.05.2021 | Elian Yildirim |
+
 # <a name="Summary"></a>8. Summary
+The Navigator provides the framework for the entire application and ensures that it has a regulated and clear structure. All tests have been passed, so the Navigator fulfills all its functions completely.
 
 # <a name="Appendix"></a>9. Appendix
 
+## 9.1 Module Test Cases
+
+### <a name="TS1_1">9.1.1 Results of Testcase <TC-001-1: Create new project>
+| Testcase ID  |    TC-001-1   | 
+|----------|:-------------------|
+|Testcase Name|Create new project|
+|Req.-ID|LF10, LF20|
+|Test Setup|No test file needed|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result| Actual result |
+|----------|:-------------------|:----------|:--------|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen | Homepage opens up on localhost:4200 in browser |
+| 2 | Click on button "create new project" | Modal opens up with input for project name and submit button | Modal opens up with input and button |
+| 3 | Fill in project name and submit | Project overview opens up with given name and button for adding POU | Project overview with inputted name opens up |
+| 4 | Add POU | Modal opens up with settings for new POU (form) | Modal with settings for POU open up |
+| 5 | Click added POU | Editor opens up | Editor opens up |
+
+<b>Tester: </b>Elian Yildirim<br><br>
+<b>Date: </b>02.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+### <a name="TS1_2">9.1.2 Results of Testcase <TC-001-2: Open project>
+| Testcase ID  |    TC-001-2   | 
+|----------|:-------------------|
+|Testcase Name|Open project|
+|Req.-ID|LF10, LF20|
+|Test Setup|plc.xml is used as test file|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:---------|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser on localhost:4200|
+| 2 | Click on button "open new project" | Modal opens up with file upload for existing project (XML-format) and submit button |Modal opes up and file can be selected from system to upload and submitted with button|
+| 3 | Submit | Project overview opens up with name of opened project, existing POUs (clickable for editing) and button for adding POUs |Project overview opens up with four POUs and name of project|
+| 4 | Click POU | Redirect to editor |Editor opens up (and function blocks of POU can be seen / edited)|
+
+<b>Tester: </b>Elian Yildirim<br><br>
+<b>Date: </b>02.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+### <a name="TS1_3">9.1.3 Results of Testcase <TC-001-3: Go back to homepage>
+
+| Testcase ID  |    TC-001-3   | 
+|----------|:-------------------|
+|Testcase Name|Go back to homepage|
+|Req.-ID|LF10, LF20|
+|Test Setup|No test file needed|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:----|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser on localhost:4200|
+| 2 | Go to new page by opening or creating new project | New page opens up |Project overview opens up after creating new project|
+| 3 | Click home icon on navigation bar | Homepage appears |Homepage opens up (navigates back to home)|
+
+<b>Tester: </b>Elian Yildirim<br><br>
+<b>Date: </b>02.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+### <a name="TS1_4">9.1.4 Results of Testcase <TC-001-4: Refresh page while working on project>
+
+| Testcase ID  |    TC-001-4   | 
+|----------|:-------------------|
+|Testcase Name|Refresh page while working on project|
+|Req.-ID|LF10, LF20|
+|Test Setup|plc.xml is used as test file |
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:------|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser on localhost:4200|
+| 2 | Open project | Project overview opens up |Project overview appears|
+| 3 | Click POU | Editor appears | Editor opens up|
+| 4 | Click refresh button in Browser | Alert appears to ask if the site really should be refreshed |Alert with "Möchten Sie diese site wirklich verlassen?" appears with buttons yes / no|
+
+<b>Tester: </b>Elian Yildirim<br><br>
+<b>Date: </b>02.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+### <a name="TS1_5">9.1.5 Results of Testcase <TC-001-5: Delete POU by mistake>
+
+| Testcase ID  |    TC-001-5   | 
+|----------|:-------------------|
+|Testcase Name|Delete POU by mistake|
+|Req.-ID|LF10, LF20|
+|Test Setup|No test file needed|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:--------|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser at localhost:4200|
+| 2 | Create project | Project overview opens up |Project overview appears (empty)|
+| 3 | Create POU | POU appears |Created POU appears with delete button and name|
+| 4 | Click delete button of POU | Modal opens up with question if user really wants to delete this POU and submit / close button |Modal appears with question of deleting POU and delete / close button|
+| 5 | Click delete button | POU gets deleted |POU disappears (deleted)|
+
+<b>Tester: </b>Elian Yildirim<br><br>
+<b>Date: </b>02.05.2020<br><br>
+<b>Testcase result: </b>PASS
