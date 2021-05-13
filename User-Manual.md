@@ -50,16 +50,16 @@ This will lunch a development serve on ```localhost://4200``` open that on your 
 # <a name="Navigator"></a>4. Navigator
 ## <a name="Usage"></a>4.1. Usage
 <br>
-<br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/NavigationBar.png">
-<br>
 <br>
 There is a bar at the top of each (sub) page. On it there is a house icon for navigation back to the homepage. Next to the home button is an about button, which you can use to get to the about page, unless you are in the editor. 
 In addition, you can always see the name of the project or product including version (currently PLCOpen-Editor 1.0) on the bar.
+<br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/homepage.png">
+<br>
 On the homepage you can click on three boxes. Through them you can create a new project, upload and open an existing project or access the user manual. If you decide to create a new project an input opens, where you can enter the project name and open it. If you click the button to open an existing project, you can upload a file to open it. 
 <br>
-<img height=50 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/pouOverview.png">
+<img height=500 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/pouOverview.png">
 <br>
 If a project is opened, you can see the overview with the different POUs (programs). There you can add a new POU, delete an existing pou, or export your project by clicking the button 'export'. Furthermore you can change to another project by clicking the button 'Open another project'. If you decide to add a new POU, you will be asked to enter a name, the type and the language of the POU. For a language you can choose between Sequential Function Chart(SFC) and Function Block Diagram (FBD). For a type you can choose between programm, function and function block. To open a POU and therefore get to the editor you simply have to click on the name of the POU.
 
