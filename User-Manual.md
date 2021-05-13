@@ -2,8 +2,14 @@
 2. [Introduction](#Introduction)
 3. [Installation](#Installation)
 4. [Navigator](#Navigator)
+    1. [Usage](#Usage)
 5. [Converter](#Converter)
+    1. [Import](#Import)
+    2. [Export](#Export)
 6. [Editor](#Editor)
+    1. [Adding a function block](#addFB)
+    2. [Adding a variable](#addVar)
+    2. [Adding connections](#addCon)
 
 | Author | Comment | Date | Version|
 |--------------|:-------------:|:------------:|:------:|
