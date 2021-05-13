@@ -69,7 +69,7 @@ If a project is opened, you can see the overview with the different POUs (progra
 # <a name="Converter "></a>5. Converter 
 ## <a name="Import"></a>5.1. Import
 Click on 'Open Project' on the homepage to upload an existing file. Choose the file and click 'open'. By clicking this button the file gets imported. The pous get read and appear in the pou list. Click then on a specific pou to load the pou and illustrate it on the editor. 
-To export a file 
+
 ## <a name="Export"></a>5.2. Export
 While editing you can press the button with the save icon to save your current version to the xml file. To export the xml file you can go back to the pou overview, where there is a export button. By clicking the button, the xml-file of the project gets exported.
 
