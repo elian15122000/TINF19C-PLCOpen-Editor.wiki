@@ -83,7 +83,7 @@ The module is one of the most important parts of the PLCOpen-Editor, as errors i
 # <a name="ModuleTest"></a>7. Module Test
 ## <a name="Testplan"></a>7.1. Component Testplan
 | Test-ID  |   Feature ID  |  Test Specification |
-|----------|:--------------|:-------------------:|
+|----------|:--------------|:--------------------|
 | TC-003-1 |       LF40        |     This test is done from a black-box-view. This test verifies that empty files cannot be imported.                |
 | TC-003-2   |    LF40           |            This test ist done from a black-box-view. This test verifies that corrupt files cannot be imported.    |
 | TC-003-3 | LF80 | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
