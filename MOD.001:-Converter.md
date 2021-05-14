@@ -86,10 +86,10 @@ The module is one of the most important parts of the PLCOpen-Editor, as errors i
 ## <a name="Testplan"></a>7.1. Component Testplan
 | Test-ID  |   Feature ID  |  Test Specification |
 |----------|:--------------|:--------------------|
-| TC-003-1 |       LF40        |     This test is done from a black-box-view. This test verifies that empty files cannot be imported.                |
-| TC-003-2   |    LF40           |            This test ist done from a black-box-view. This test verifies that corrupt files cannot be imported.    |
-| TC-003-3 | LF40, LF80 | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
-| TC-003-4   | LF40 |  This test ist done from a black-box-view. This test verifies that valid files can be imported and get converted to TypeScript Objects. |
+| TC-003-1 |       [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)        |     This test is done from a black-box-view. This test verifies that empty files cannot be imported.                |
+| TC-003-2   |    [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)           |            This test ist done from a black-box-view. This test verifies that corrupt files cannot be imported.    |
+| TC-003-3 | [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation), LF80 | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
+| TC-003-4   | [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation) |  This test ist done from a black-box-view. This test verifies that valid files can be imported and get converted to TypeScript Objects. |
 
 
 # <a name="Testreport"></a>7.2. Component Testreport
@@ -114,7 +114,7 @@ This module is responsible for converting an imported xml-file into variables, s
 | Testcase ID  |    TC-003-1   | 
 |----------|:-------------------|
 |Testcase Name|Import empty file|
-|Req.-ID|LF40|
+|Req.-ID|[LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)|
 |Test Setup|emptyXML.xml is uses as test file|
 
 <b><u>Test Steps</u></b>
@@ -136,7 +136,7 @@ This module is responsible for converting an imported xml-file into variables, s
 | Testcase ID  |    TC-003-2   | 
 |----------|:-------------------|
 |Testcase Name|Import corrupted file|
-|Req.-ID|LF40|
+|Req.-ID|[LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)|
 |Test Setup|corruptedXML.xml is used as test file|
 
 <b><u>Test Steps</u></b>
@@ -158,7 +158,7 @@ This module is responsible for converting an imported xml-file into variables, s
 | Testcase ID  |    TC-003-3   | 
 |----------|:-------------------|
 |Testcase Name| Exchange between development environments|
-|Req.-ID|LF40, LF80|
+|Req.-ID|[LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation), LF80|
 |Test Setup | plc.xml|
 
 <b><u>Test Steps</u></b>
@@ -182,7 +182,7 @@ This module is responsible for converting an imported xml-file into variables, s
 | Testcase ID  |    TC-003-2   | 
 |----------|:-------------------|
 |Testcase Name|Import valid file|
-|Req.-ID|LF40|
+|Req.-ID|[LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)|
 |Test Setup|plc.xml is used as test file|
 
 <b><u>Test Steps</u></b>
