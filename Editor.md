@@ -78,7 +78,7 @@ The graph consists the nodes, edges and it's editing. These are specified as att
 
 # <a name="Implementation"></a>6. Implementation
 The implementation follows the design described in chapter 5. TypeScript was used as the programming language, as the module is in the context of an angular project. 
-<br><br><b>Function: connect_points(sourcePoint, targetPoint): void void</b><br>
+<br><br><b>6.1. Function: connect_points(sourcePoint, targetPoint): void void</b><br>
 This function takes two connection points that shall be connected.
 The function runs a couple of checks to make sure that the connection is a valid one.
 
@@ -91,28 +91,28 @@ Following checks are performed:
 
 After all the Checks are performed the two points are connected
 
-<br><br><b>Function: updateChart(): void </b><br>
+<br><br><b>6.2. Function: updateChart(): void </b><br>
 Whenever a change is to be made on the content of the graph, this function has to be called, otherwise the graph doesn't update.
 
-<br><br><b>Function: add_edge(sourceId, targetId): string </b><br>
+<br><br><b>6.3. Function: add_edge(sourceId, targetId): string </b><br>
 To add a edge to edges passed to the graph, this function is called.
 the sourceId and targetId are the Ids for the nodes that are to be connected
 
-<br><br><b>Function: remove_edge(edgeId): void</b><br>
+<br><br><b>6.4. Function: remove_edge(edgeId): void</b><br>
 This function removes an edge from the list of edges passed to the ngx-component.
 When a edge is removed from the list, it's not rendered anymore on the graph
 
-<br><br><b>Function: set_selected_node(node: PLCNode): void</b><br>
+<br><br><b>6.5. Function: set_selected_node(node: PLCNode): void</b><br>
 When clicking a node in the editor, this function is called to change the variable selectedNode to match the passed node from the html component.
 
-<br><br><b>Function: get_related_edges(nodeId): any </b><br>
+<br><br><b>6.6. Function: get_related_edges(nodeId): any </b><br>
 This function loop through the edges list and returns a list of all edges that has the passed nodeId as source or as target.
 
 
-<br><br><b>Function: save(): void</b><br>
+<br><br><b>6.7. Function: save(): void</b><br>
 This function calls the save_to_xml function from the editorService which converts all the program date into xml and saves it to the current project
 
-<br><br><b>Function: add_variable(form)</b><br>
+<br><br><b>6.8. Function: add_variable(form)</b><br>
 When the user adds a new variable they have to fill a form about the information of the variable. this form is passed an proccessed to add the variable with the selected options.
 
 
