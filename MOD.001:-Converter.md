@@ -19,6 +19,7 @@
 |Leonie de Santis|Write Chapter 1-4|April 22, 2021 |0.1 |
 |Franziska Kopp|Write Chapter 5+6|April 22, 2021|0.2 |
 |Franziska Kopp, Leonie de Santis | Write Chapter 7 |  May 13, 2021 |0.3 |
+|Franziska Kopp | Write Chapter 8+9 and add links |  May 14, 2021 |1.0 |
 
 # <a name="Scope"></a>1. Scope
 The Module Documentation (MOD) describes the architecture and the main features of the converter. It also describes the module test including the results. If there are some risks related to the module itself, they shall be noted and commented within this document. 
@@ -40,7 +41,7 @@ From the user's perspective, the module should allow uploading an XML file. The 
 Additionally it should be possible to export the program. For this the converter should generate an XML file that contains the information of the PLC project. The XML schema of PLC Open is used to generate the XML file, to be able to exchange the program between development environments 
 
 ## <a name="Requirements"></a>3.2. Requirements
-The module has the task to fulfill the requirements under [/LF40/](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation) and /LF70/ in the SRS. The following features are part of these requirements: 
+The module has the task to fulfill the requirements under [/LF40/](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation) and [/LF80](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#28-lf80exporter) in the SRS. The following features are part of these requirements: 
 1.	The user must be able to upload a file.  
 2.	It is required to check if the imported file is convertible. In case of violation, an error message is displayed and the user is asked to import a new file. If the file is valid, it can be imported. 
 3.	The imported file must be converted to an object that is easy to use with Angular and suitable for graphical representation. 
@@ -88,7 +89,7 @@ The module is one of the most important parts of the PLCOpen-Editor, as errors i
 |----------|:--------------|:--------------------|
 | TC-003-1 |       [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)        |     This test is done from a black-box-view. This test verifies that empty files cannot be imported.                |
 | TC-003-2   |    [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation)           |            This test ist done from a black-box-view. This test verifies that corrupt files cannot be imported.    |
-| TC-003-3 | [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation), LF80 | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
+| TC-003-3 | [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation), [LF80](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#28-lf80exporter) | This test is done from a black-box-view. This test verifies that a exported file can be opened in other development environments.  |
 | TC-003-4   | [LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation) |  This test ist done from a black-box-view. This test verifies that valid files can be imported and get converted to TypeScript Objects. |
 
 
@@ -158,7 +159,7 @@ This module is responsible for converting an imported xml-file into variables, s
 | Testcase ID  |    TC-003-3   | 
 |----------|:-------------------|
 |Testcase Name| Exchange between development environments|
-|Req.-ID|[LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation), LF80|
+|Req.-ID|[LF40](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation), [LF80](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#28-lf80exporter)|
 |Test Setup | plc.xml|
 
 <b><u>Test Steps</u></b>
