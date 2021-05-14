@@ -28,10 +28,10 @@ The Module Documentation (MOD) describes the architecture and the main features 
 The Editor Module is responsible for the processing and connections of the individual building blocks. It shall be able to create the program fundamentally via the UI. It's based on the library <a href="https://swimlane.github.io/ngx-graph/">ngx-graph</a> from Swimlane.
 
 # <a name="Definitions"></a>2. Definitions
-<b> View </b> Attribute to set the size of the edit area<br><br>
+<b> POU </b> Program Organization Unit. A PLC Project is made of many POUs<br><br>
 <b> Update </b> Attribute needed to pass updates to the ngx-graph<br><br>
-<b> Nodes </b> Attribute that pass the blocks into the graph<br><br>
-<b> Edges </b> Attribute that pass the connections between the blocks into the graph<br><br>
+<b> Nodes </b>List of all objects rendered on the graph. Must be passed to ngx-graph to be rendered.<br><br>
+<b> Edges </b>List of all connections between objects on the graph. Musst passed to ngx-graph to be rendered.<br><br>
 
 # <a name="ModuleRequirements"></a>3. Module Requirements
 ## <a name="UserView"></a>3.1. User View
