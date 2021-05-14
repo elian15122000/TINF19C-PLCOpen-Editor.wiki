@@ -139,9 +139,9 @@ The following problems could arrise with the editor.
 
 | Test-ID  |  Pass/Fall |  Test Observation | Date | Tester |
 |----------|:----------:|:-----------------:|:----:|:------:|
-| TC-002-1|     FAIL    |                   |      |     MOUAZ TABBOUSH   |
-|TC-002-2 |     FAIL   |                   |      |      MOUAZ TABBOUSH  |
-|TC-002-3 |     PASS   |                   |      |      MOUAZ TABBOSU  |
+| [TC-002-01](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_1)|     FAIL    |                   |      |     MOUAZ TABBOUSH   |
+|[TC-002-2](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_2) |     FAIL   |                   |      |      MOUAZ TABBOUSH  |
+|[TC-002-3](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_3) |     PASS   |                   |      |      MOUAZ TABBOUSH  |
 
 # <a name="Summary"></a>8. Summary
 
