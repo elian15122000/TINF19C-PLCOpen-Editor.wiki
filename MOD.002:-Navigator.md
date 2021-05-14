@@ -12,6 +12,13 @@
     2. [Component Testreport](#Testreport)
 8. [Summary](#Summary)
 9. [Appendix](#Appendix)
+    1. [Module Test Cases](#TestCases)
+        1. [Results of Testcase <TC-001-1: Create new project>](#TS1_1)  
+        2. [Results of Testcase <TC-001-2: Open project>](#TS1_2)
+        3. [Results of Testcase <TC-001-3: Routes>](#TS1_3)
+        4. [Results of Testcase <TC-001-4: Refresh page while working on project>](#TS1_4)
+        5. [Results of Testcase <TC-001-5: Delete POU by mistake>](#TS1_5)
+        6. [Results of Testcase <TC-001-5: Delete POU by mistake>](#TS1_6)
 
 | Author | Comment | Date | Version|
 |--------------|:-------------:|:------------:|:------:|
@@ -71,22 +78,22 @@ The implementation follows the design described in chapter 5. TypeScript was use
 ## <a name="Testplan"></a>7.1. Component Testplan
 | Test-ID  |   Feature ID  |  Test Specification |
 |----------|:--------------|:--------------------|
-| TC-001-1  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that new projects can be created |
-| TC-001-2  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that existing projects can be opened |
-| TC-001-3  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's always possible to navigate back to the homepage |
-| TC-001-4  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to directly refresh the page while working on project |
-| TC-001-5  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to delete a POU directly by mistake |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_1">TC-001-1</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that new projects can be created |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_2">TC-001-2</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that existing projects can be opened |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_3">TC-001-3</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's always possible to navigate back to the homepage |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_4">TC-001-4</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to directly refresh the page while working on project |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_5">TC-001-5</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to delete a POU directly by mistake |
 
 ## <a name="Testreport"></a>7.2. Component Testreport
 
 
 | Test-ID  |  Pass/Fail |  Test Observation | Date | Tester |
 |----------|:-----------|:------------------|:-----|:------|
-| TC-001-1 | PASS |                   | 02.05.2021 | Elian Yildirim |
-| TC-001-2 | PASS |                   | 02.05.2021 | Elian Yildirim |
-| TC-001-3 | PASS |                   | 02.05.2021 | Elian Yildirim |
-| TC-001-4 | PASS |                   | 02.05.2021 | Elian Yildirim |
-| TC-001-5 | PASS |                   | 02.05.2021 | Elian Yildirim |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_1">TC-001-1</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_2">TC-001-2</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_3">TC-001-3</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_4">TC-001-4</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_5">TC-001-5</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
 
 # <a name="Summary"></a>8. Summary
 The Navigator provides the framework for the entire application and ensures that it has a regulated and clear structure. All tests have been passed, so the Navigator fulfills all its functions completely.
@@ -95,10 +102,10 @@ The Navigator provides the framework for the entire application and ensures that
 
 Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan">TINF19C PLCOpen-Editor STP</a>
 
-## 9.1 Module Test Cases
+## <a href="TestCases"></a> 9.1 Module Test Cases
 
 ### <a name="TS1_1">9.1.1 Results of Testcase <TC-001-1: Create new project>
-| Testcase ID  |    TC-001-1   | 
+| Testcase ID  |    <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_1">TC-001-1</a>   | 
 |----------|:-------------------|
 |Testcase Name|Create new project|
 |Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
@@ -121,11 +128,11 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 <hr>
 
 ### <a name="TS1_2">9.1.2 Results of Testcase <TC-001-2: Open project>
-| Testcase ID  |    TC-001-2   | 
+| Testcase ID  |    <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_2">TC-001-2</a>   | 
 |----------|:-------------------|
 |Testcase Name|Open project|
 |Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
-|Test Setup|plc.xml is used as test file|
+|Test Setup|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/SOURCE/src/assets/plc_valid.xml">plc_valid.xml</a> is used as test file|
 
 <b><u>Test Steps</u></b>
 
@@ -144,7 +151,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 
 ### <a name="TS1_3">9.1.3 Results of Testcase <TC-001-3: Routes>
 
-| Testcase ID  |    TC-001-3   | 
+| Testcase ID  |    <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_3">TC-001-3</a>  | 
 |----------|:-------------------|
 |Testcase Name|Routes|
 |Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
@@ -170,7 +177,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 
 ### <a name="TS1_4">9.1.4 Results of Testcase <TC-001-4: Refresh page while working on project>
 
-| Testcase ID  |    TC-001-4   | 
+| Testcase ID  |    <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_4">TC-001-4</a>   | 
 |----------|:-------------------|
 |Testcase Name|Refresh page while working on project|
 |Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
@@ -193,7 +200,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 
 ### <a name="TS1_5">9.1.5 Results of Testcase <TC-001-5: Delete POU by mistake>
 
-| Testcase ID  |    TC-001-5   | 
+| Testcase ID  |    <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_5">TC-001-5</a>   | 
 |----------|:-------------------|
 |Testcase Name|Delete POU by mistake|
 |Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
@@ -211,4 +218,26 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 
 <b>Tester: </b>Elian Yildirim<br><br>
 <b>Date: </b>02.05.2020<br><br>
+<b>Testcase result: </b>PASS
+
+<hr>
+
+### <a name="TS1_6">9.1.6 Results of Testcase <TC-001-6: Load path that doesn't exist>
+
+| Testcase ID  |    <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_6">TC-001-6 </a>  | 
+|----------|:-------------------|
+|Testcase Name|Load path that doesn't exist|
+|Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#22-lf20navigation">LF20</a>|
+|Test Setup|No test file needed|
+
+<b><u>Test Steps</u></b>
+
+| Step      | Action            | Expected result|Actual result|
+|----------|:-------------------|:----------|:--------|
+| 1 | Start program with ng serve in terminal and open page on server localhost:4200 | Homepage opens up and all components can be seen |Homepage opens up in browser at localhost:4200|
+| 2 | Load path "localhost:4200/editor/pouname" without importing a xml oder creating a new project | The editor window cannot display a non-existent pou, so it redirect the User to the project overview| The User is redirected to the project overview to upload or create a project. The editor can only be opened and used with an existing POU. |
+
+
+<b>Tester: </b>Leonie de Santis<br><br>
+<b>Date: </b>12.05.2021<br><br>
 <b>Testcase result: </b>PASS
