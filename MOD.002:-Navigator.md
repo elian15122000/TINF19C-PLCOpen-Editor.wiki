@@ -39,7 +39,7 @@ In addition, the user always sees the name of the project or product including v
 The design and the colors were chosen to create a simple design and only the important functions are highlighted in blue or red. The user can also access the editor from any mobile device, as it is completely responsive.
 
 ## <a name="Requirements"></a>3.2. Requirements
-The module has the task to fulfill the requirements under /LF10/ and /LF20/ in the SRS. The following features are part of these requirements: 
+The module has the task to fulfill the requirements under <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">/LF10/</a> and <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#22-lf20navigation">/LF20/</a> in the SRS. The following features are part of these requirements: 
 1. User can navigate through the complete page
 2. User can navigate through entire project.
 3. User can see overview of project and programs.
@@ -71,11 +71,11 @@ The implementation follows the design described in chapter 5. TypeScript was use
 ## <a name="Testplan"></a>7.1. Component Testplan
 | Test-ID  |   Feature ID  |  Test Specification |
 |----------|:--------------|:--------------------|
-| TC-001-1  | LF10, LF20 | This test is done from a black-box-view. This test verifies that new projects can be created |
-| TC-001-2  | LF10, LF20 | This test is done from a black-box-view. This test verifies that existing projects can be opened |
-| TC-001-3  | LF10, LF20 | This test is done from a black-box-view. This test verifies that it's always possible to navigate back to the homepage |
-| TC-001-4  | LF10, LF20 | This test is done from a black-box-view. This test verifies that it's not possible to directly refresh the page while working on project |
-| TC-001-5  | LF10, LF20 | This test is done from a black-box-view. This test verifies that it's not possible to delete a POU directly by mistake |
+| TC-001-1  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that new projects can be created |
+| TC-001-2  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that existing projects can be opened |
+| TC-001-3  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's always possible to navigate back to the homepage |
+| TC-001-4  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to directly refresh the page while working on project |
+| TC-001-5  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to delete a POU directly by mistake |
 
 ## <a name="Testreport"></a>7.2. Component Testreport
 
@@ -101,7 +101,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 | Testcase ID  |    TC-001-1   | 
 |----------|:-------------------|
 |Testcase Name|Create new project|
-|Req.-ID|LF10, LF20|
+|Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
 |Test Setup|No test file needed|
 
 <b><u>Test Steps</u></b>
@@ -124,7 +124,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 | Testcase ID  |    TC-001-2   | 
 |----------|:-------------------|
 |Testcase Name|Open project|
-|Req.-ID|LF10, LF20|
+|Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
 |Test Setup|plc.xml is used as test file|
 
 <b><u>Test Steps</u></b>
@@ -147,7 +147,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 | Testcase ID  |    TC-001-3   | 
 |----------|:-------------------|
 |Testcase Name|Routes|
-|Req.-ID|LF10, LF20|
+|Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
 |Test Setup|No test file needed|
 
 <b><u>Test Steps</u></b>
@@ -173,7 +173,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 | Testcase ID  |    TC-001-4   | 
 |----------|:-------------------|
 |Testcase Name|Refresh page while working on project|
-|Req.-ID|LF10, LF20|
+|Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
 |Test Setup|plc.xml is used as test file |
 
 <b><u>Test Steps</u></b>
@@ -196,7 +196,7 @@ Reference: <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki
 | Testcase ID  |    TC-001-5   | 
 |----------|:-------------------|
 |Testcase Name|Delete POU by mistake|
-|Req.-ID|LF10, LF20|
+|Req.-ID|<a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a>|
 |Test Setup|No test file needed|
 
 <b><u>Test Steps</u></b>
