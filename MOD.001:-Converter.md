@@ -40,7 +40,7 @@ From the user's perspective, the module should allow uploading an XML file. The 
 Additionally it should be possible to export the program. For this the converter should generate an XML file that contains the information of the PLC project. The XML schema of PLC Open is used to generate the XML file, to be able to exchange the program between development environments 
 
 ## <a name="Requirements"></a>3.2. Requirements
-The module has the task to fulfill the requirements under /LF40/ and /LF70/ in the SRS. The following features are part of these requirements: 
+The module has the task to fulfill the requirements under [/LF40/](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#24-lf40file-validation) and /LF70/ in the SRS. The following features are part of these requirements: 
 1.	The user must be able to upload a file.  
 2.	It is required to check if the imported file is convertible. In case of violation, an error message is displayed and the user is asked to import a new file. If the file is valid, it can be imported. 
 3.	The imported file must be converted to an object that is easy to use with Angular and suitable for graphical representation. 
