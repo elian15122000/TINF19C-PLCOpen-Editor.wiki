@@ -9,7 +9,8 @@
 6. [Editor](#Editor)
     1. [Adding a function block](#addFB)
     2. [Adding a variable](#addVar)
-    2. [Adding connections](#addCon)
+    3. [Adding connections](#addCon)
+    4. [Further actions](#actions)
 
 | Author | Comment | Date | Version|
 |--------------|:-------------:|:------------:|:------:|
@@ -89,11 +90,6 @@ To export the xml file you will have to go back to the pou overview, where there
 <br><br>
 
 # <a name="Editor"></a>6. Editor
-While editing you can press the button with the save icon.
-<br><br>
-<img height=100 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/SaveToXML.png">
-<br><br>
-This button will cache your changes you made in the editor.
 
 ## <a name="addFB"></a>6.1. Adding a function block
 <br><br>
@@ -108,7 +104,11 @@ On the right side of the window there is a library where you can choose a functi
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/variables.png">
 <br><br>
-Click the '+'-button to add a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. Here you can choose the variable you want to add, and you can choose the type of the variable and if it shall be negated. By clicking the button 'add' the variable will appear on the editor. 
+Click the '+'-button to add a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. Note that the field documentation is not supported yet and will not be saved to the xml-file! You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. 
+<br><br>
+<img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/variables.png">
+<br><br>
+Here you can choose the variable that you want to add, and you can choose the type of the variable (if it has an input, output or both) and if it shall be negated. By clicking the button 'add' the variable will appear on the editor. 
 
 ## <a name="addCon"></a>6.3. Adding connections
 <br><br>
@@ -116,3 +116,14 @@ Click the '+'-button to add a new variable. There you can set a name, a class, a
 <br><br>
 Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. 
 
+## <a name="actions"></a>6.4. Further actions
+While editing you can press the button with the save icon.
+<br><br>
+<img height=100 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/SaveToXML.png">
+<br><br>
+This button will cache your changes you made in the editor.
+Furthermore there is a refresh icon next to the save button. 
+<br><br>
+<img height=100 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/update.png">
+<br><br>
+By clicking this button the chart will be updated.
