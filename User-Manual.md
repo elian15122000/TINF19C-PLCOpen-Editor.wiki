@@ -106,7 +106,7 @@ On the right side of the window there is a library where you can choose a functi
 <br><br>
 Click the '+'-button to add a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. Note that the field documentation is not supported yet and will not be saved to the xml-file! You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. 
 <br><br>
-<img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/variables.png">
+<img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/addVariable.png">
 <br><br>
 Here you can choose the variable that you want to add, and you can choose the type of the variable (if it has an input, output or both) and if it shall be negated. By clicking the button 'add' the variable will appear on the editor. 
 
