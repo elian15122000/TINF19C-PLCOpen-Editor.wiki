@@ -15,6 +15,7 @@
 | Author | Comment | Date | Version|
 |--------------|:-------------:|:------------:|:------:|
 |Franziska Kopp|Create|May 13, 2021 |1.0 |
+|Franziska Kopp|Revision of Chapter 4-6|May 18, 2021 |1.1 |
 
 
 # <a name="Glossar"></a>1. Glossar
@@ -104,7 +105,7 @@ On the right side of the window there is a library where you can choose a functi
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/variables.png">
 <br><br>
-Click the '+'-button to declare a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. Note that the field documentation is not supported yet and will not be saved to the xml-file! You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. 
+Click the '+'-button to declare a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. Note that the field documentation is not supported yet and will therefore not be saved to the xml-file! You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. 
 <br><br>
 <img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/addVariable.png">
 <br><br>
