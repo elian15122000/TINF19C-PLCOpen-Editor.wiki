@@ -116,7 +116,7 @@ Here you can choose the variable that you want to add, and you can choose the ty
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/connections.png">
 <br><br>
-Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. Note that this feature is not implemented fully yet and bugs might appear.
+Click on the element, you want to add a connection to. There will appear dropdown lists as shown in the image above, where you can choose what the input and output of a variable shall be connected with. Note that this feature is not implemented fully yet and bugs might appear.
 
 ## <a name="actions"></a>6.4. Further actions
 While editing you can press the button with the save icon.
