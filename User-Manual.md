@@ -83,7 +83,7 @@ For a language you can choose between Sequential Function Chart (SFC) and Functi
 
 # <a name="Converter "></a>5. Converter 
 ## <a name="Import"></a>5.1. Import
-Click on 'Open Project' on the homepage to upload an existing file as described in Chapter 4. Choose the file and click 'open'. By clicking this button the file gets imported. The POUs get read and appear in the POU list. Click then on a specific POU to load the POU and illustrate it on the editor. 
+Click on 'Open Project' on the homepage to upload an existing file as described in Chapter 4. [Navigator](#Navigator). Choose the file and click 'open'. By clicking this button the file gets imported. The POUs get read and appear in the POU list. Click then on a specific POU to load the POU and illustrate it on the editor. 
 
 ## <a name="Export"></a>5.2. Export
 To export the xml file you will have to go back to the POU overview, where there is an export button. By clicking the button, the xml-file of the project gets exported.
@@ -116,7 +116,7 @@ Here you can choose the variable that you want to add, and you can choose the ty
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/connections.png">
 <br><br>
-Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. Note that this feature is not implemented yet fully and bugs might appear.
+Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. Note that this feature is not implemented fully yet and bugs might appear.
 
 ## <a name="actions"></a>6.4. Further actions
 While editing you can press the button with the save icon.
