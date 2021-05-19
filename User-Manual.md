@@ -16,6 +16,7 @@
 |--------------|:-------------:|:------------:|:------:|
 |Franziska Kopp|Create|May 13, 2021 |1.0 |
 |Franziska Kopp|Revision of Chapter 4-6|May 18, 2021 |1.1 |
+|Franziska Kopp|Revision of Chapter 4-6|May 19, 2021 |2.0 |
 
 
 # <a name="Glossar"></a>1. Glossar
@@ -62,11 +63,11 @@ In addition, you can always see the name of the project or product including ver
 <br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/homepage.png">
 <br><br>
-On the homepage you can click on three boxes that are shown in the picture above. By clicking on them you can create a new project, upload and open an existing project or access the user manual. If you decide to create a new project an input opens which you can see in the following picture.
+On the homepage you can click on three boxes that are shown in the picture above. By clicking on them you can create a new project, upload and open an existing project or access the user manual. If you decide to create a new project click the button 'New Project' and an input will open which you can see in the following picture.
 <br><br>
 <img height=200 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/NewProject.png">
 <br><br>
-Here you can enter the project name and then open it. If you click the button to open an existing project, you can upload a file to open it as you can see in the picture below.
+Here you can enter the project name and then open it. If you decide to upload an existing project click the button 'Open Project'. Here you can upload a file to open it as you can see in the picture below.
 <br><br>
 <img height=200 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/OpenProject.png">
 <br><br>
@@ -78,14 +79,14 @@ Here you can add a new POU, delete an existing POU and also export your project 
 <br><br>
 <img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/createPOU.png">
 <br><br>
-For a language you can choose between Sequential Function Chart(SFC) and Function Block Diagram (FBD). For a type only "program" is supported at the moment. To open a POU and therefore get to the editor you simply have to click on the name of the POU.
+For a language you can choose between Sequential Function Chart (SFC) and Function Block Diagram (FBD). For a type only "program" is supported at the moment. To open a POU and therefore get to the editor you simply have to click on the name of the POU.
 
 # <a name="Converter "></a>5. Converter 
 ## <a name="Import"></a>5.1. Import
-Click on 'Open Project' on the homepage to upload an existing file as described in Chapter 4. Choose the file and click 'open'. By clicking this button the file gets imported. The pous get read and appear in the POU list. Click then on a specific POU to load the POU and illustrate it on the editor. 
+Click on 'Open Project' on the homepage to upload an existing file as described in Chapter 4. Choose the file and click 'open'. By clicking this button the file gets imported. The POUs get read and appear in the POU list. Click then on a specific POU to load the POU and illustrate it on the editor. 
 
 ## <a name="Export"></a>5.2. Export
-To export the xml file you will have to go back to the pou overview, where there is an export button. By clicking the button, the xml-file of the project gets exported.
+To export the xml file you will have to go back to the POU overview, where there is an export button. By clicking the button, the xml-file of the project gets exported.
 <br><br>
 <img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/Export.png">
 <br><br>
@@ -105,7 +106,7 @@ On the right side of the window there is a library where you can choose a functi
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/variables.png">
 <br><br>
-Click the '+'-button to declare a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. Note that the field documentation is not supported yet and will therefore not be saved to the xml-file! You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. 
+Click the '+'-button to declare a new variable. There you can set a name, a class, an IEC-address, an initial value, options and you may add a documentation. Note that the field documentation is not supported yet and will therefore not be saved to the xml-file! All other attributes will be saved to the xml file. The name will be the name of the variable. For the field class you may choose where the variable shall be created (e.g. local or external). The field type will be the type of the variable like for example a bollean or an integer. Moreover you can set the IEC-address of the variable and you may set an initial value. You can also delete variables by clicking the delete icon. To add a variable to the editor, you can click the button 'add variable'. 
 <br><br>
 <img height=300 src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/addVariable.png">
 <br><br>
@@ -115,7 +116,7 @@ Here you can choose the variable that you want to add, and you can choose the ty
 <br><br>
 <img src="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/Resources/connections.png">
 <br><br>
-Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. 
+Click on the element, you want to add a connection to. There will appear dropdown lists, where you can choose what the input and output of a variable shall be connected with. Note that this feature is not implemented yet fully and bugs might appear.
 
 ## <a name="actions"></a>6.4. Further actions
 While editing you can press the button with the save icon.
