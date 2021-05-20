@@ -27,6 +27,9 @@
 The Module Documentation (MOD) describes the architecture and the main features a Module. If there are some risks related to the module itself, they shall be noted and commented within this document.
 The Editor Module is responsible for the processing and connections of the individual building blocks. It shall be able to create the program fundamentally via the UI. It's based on the library <a href="https://swimlane.github.io/ngx-graph/">ngx-graph</a> from Swimlane.
 
+
+You can find the code for the module [Here.](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/blob/master/SOURCE/src/app/graph/graph.component.ts)
+
 # <a name="Definitions"></a>2. Definitions
 <b> POU </b> Program Organization Unit. A PLC Project is made of many POUs<br><br>
 <b> Update </b> Attribute needed to pass updates to the ngx-graph<br><br>
@@ -139,9 +142,9 @@ The following problems could arrise with the editor.
 
 | Test-ID  |  Pass/Fall |  Test Observation | Date | Tester |
 |----------|:----------:|:-----------------:|:----:|:------:|
-| [TC-002-01](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_1)|     FAIL    |                   |      |     MOUAZ TABBOUSH   |
-|[TC-002-2](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_2) |     FAIL   |                   |      |      MOUAZ TABBOUSH  |
-|[TC-002-3](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_3) |     PASS   |                   |      |      MOUAZ TABBOUSH  |
+| [TC-002-01](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_1)|     Pass    |    NONE NEEDED               |      |     MOUAZ TABBOUSH   |
+|[TC-002-2](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_2) |     FAIL   |      [Issue](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/issues/63)      |      |      MOUAZ TABBOUSH  |
+|[TC-002-3](https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS2_3) |     PASS   |      NONE NEEDED             |      |      MOUAZ TABBOUSH  |
 
 # <a name="Summary"></a>8. Summary
 
