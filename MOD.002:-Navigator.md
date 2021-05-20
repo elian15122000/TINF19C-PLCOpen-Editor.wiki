@@ -18,7 +18,7 @@
         3. [Results of Testcase <TC-001-3: Routes>](#TS1_3)
         4. [Results of Testcase <TC-001-4: Refresh page while working on project>](#TS1_4)
         5. [Results of Testcase <TC-001-5: Delete POU by mistake>](#TS1_5)
-        6. [Results of Testcase <TC-001-5: Delete POU by mistake>](#TS1_6)
+        6. [Results of Testcase <TC-001-6: Load path that doesn't exist>](#TS1_6)
 
 | Author | Comment | Date | Version|
 |--------------|:-------------:|:------------:|:------:|
@@ -83,6 +83,7 @@ The implementation follows the design described in chapter 5. TypeScript was use
 | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_3">TC-001-3</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's always possible to navigate back to the homepage |
 | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_4">TC-001-4</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to directly refresh the page while working on project |
 | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_5">TC-001-5</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#21-lf10gui-components">LF10, LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to delete a POU directly by mistake |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/4.-Systemtestplan#TS1_6">TC-001-6</a>  | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/1.-System-Requirements-Specification#22-lf20navigation">LF20</a> | This test is done from a black-box-view. This test verifies that it's not possible to open not existing link |
 
 ## <a name="Testreport"></a>7.2. Component Testreport
 
@@ -94,6 +95,7 @@ The implementation follows the design described in chapter 5. TypeScript was use
 | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_3">TC-001-3</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
 | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_4">TC-001-4</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
 | <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_5">TC-001-5</a> | PASS |                   | 02.05.2021 | Elian Yildirim |
+| <a href="https://github.com/elian15122000/TINF19C-PLCOpen-Editor/wiki/5.-Systemtesreport#TS1_6">TC-001-6</a> | PASS |                   | 12.05.2021 | Leonie de Santis |
 
 # <a name="Summary"></a>8. Summary
 The Navigator provides the framework for the entire application and ensures that it has a regulated and clear structure. All tests have been passed, so the Navigator fulfills all its functions completely.
